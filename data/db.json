@@ -3298,6 +3298,131 @@
      "created": "2026-11-15"
     }
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "id": "20261129-geo-trio-ii-tap",
+     "kind": "hw",
+     "t": "Geo-Trio-ii-tap：ESP32-C3读取Geo Trio II家庭显示器数据",
+     "d": "该项目通过ESP32-C3读取Geo Trio II家庭显示器上的实时电费、燃气费和电价信息，无需云服务、账户或API密钥。项目基于2022年版的T2CO-A-PCB-001_3主板，需要一定的硬件焊接和编程能力。",
+     "hw": "ESP32-C3 SuperMini",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/gaza1994/Geo-Trio-ii-tap",
+     "stars": 7,
+     "created": "2026-11-07"
+    },
+    {
+     "id": "20261129-rig-hover-rl",
+     "kind": "hw",
+     "t": "rig_hover_rl：基于ESP32-S3的RIG Hover机器人强化学习项目",
+     "d": "本项目为ESP32-S3固件与RIG Hover双轮自平衡机器人结合的强化学习项目，采用PPO算法在MuJoCo环境中训练平衡策略，并可在机器人上运行。项目包含源码、动力学模型和策略权重，支持在电脑上评估策略和训练模型，但需注意烧录固件和编译源码的过程。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/LuwuDynamics/rig_hover_rl",
+     "stars": 4,
+     "created": "2026-11-22"
+    },
+    {
+     "id": "20261129-led-mapping",
+     "kind": "hw",
+     "t": "led-mapping：3D多相机LED映射，告别繁琐操作",
+     "d": "dotfun团队打造的3D多相机LED映射解决方案，通过ESP32 WLED控制器实现高效映射，无需繁琐的逐像素操作和长时间等待，轻松应对各种场景。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Dot-Fun/led-mapping",
+     "stars": 4,
+     "created": "2026-11-27"
+    },
+    {
+     "id": "20261129-astrophilos-osr",
+     "kind": "hw",
+     "t": "astrophilos-osr：开源M42相机旋转器，支持ASCOM和INDI驱动",
+     "d": "Astrophilos OSR 是一款开源的M42相机旋转器固件和驱动，支持Windows ASCOM和Linux INDI，适用于天文摄影。它采用XIAO ESP32-S3作为核心，无需额外传感器，通过软件同步实现精确旋转。然而，3D打印文件只能在MakerWorld获取，可能增加使用门槛。",
+     "hw": "XIAO ESP32-S3 + ULN2003驱动板 + 28BYJ-48 5 V步进电机",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Astrophilos/astrophilos-osr",
+     "stars": 4,
+     "created": "2026-11-20"
+    },
+    {
+     "id": "20261129-esp32-sip-phone",
+     "kind": "hw",
+     "t": "esp32-sip-phone：基于XIAO ESP32-S3 Sense的SIP IP电话，支持G.711音频和网页配",
+     "d": "该项目基于XIAO ESP32-S3 Sense开发，实现SIP IP电话功能，支持G.711音频编码和网页配置界面。目前处于第一阶段开发，尚未进行硬件测试。",
+     "hw": "XIAO ESP32-S3 Sense",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/watanyu-mrk/esp32-sip-phone",
+     "stars": 4,
+     "created": "2026-11-10"
+    },
+    {
+     "id": "20261129-esp-32-s3-story-maker-llm",
+     "kind": "ai",
+     "t": "ESP-32-s3-Story-maker-LLM：跨板部署大模型，突破单芯片限制",
+     "d": "将15M/42M参数的Llama模型分割部署在两个ESP32-S3芯片上，通过三线UART通信实现层间协作，突破单芯片15M参数的限制，实现更大模型的推理。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/harmansingh4163-ai/ESP-32-s3-Story-maker-LLM",
+     "stars": 17,
+     "created": "2026-06-11"
+    },
+    {
+     "id": "20261129-hermes",
+     "kind": "ai",
+     "t": "Hermes：打造你的智能语音助手",
+     "d": "将ESP32变身手持语音助手，通过本地Python脑控制PC、网页和智能家居设备。支持双语（英语/泰米尔语），具备记忆功能，可通过手机应用控制，支持mDNS。项目成本约1500-3000卢比，但需要一定的编程基础。",
+     "hw": "一块ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ROHITCRAFTSYT/Hermes",
+     "stars": 16,
+     "created": "2026-09-02"
+    },
+    {
+     "id": "20261129-fairy-stackchan",
+     "kind": "ai",
+     "t": "fairy-stackchan：将M5Stack StackChan变身绝区零Fairy，实现双皮肤切换与自建语音服务",
+     "d": "本项目将M5Stack StackChan桌面机器人改造为《绝区零》Fairy角色，支持双皮肤切换和自建语音/大模型服务。基于xiaozhi-esp32的改动集，无需上游代码本体，只需覆盖到指定上游版本即可使用。项目包含全屏表情、DeepSeek对话、GPT-SoVITS音色、网页控制台等功能，但需注意不包含现成的图片、音频和模型权重。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Michae1o/fairy-stackchan",
+     "stars": 15,
+     "created": "2026-09-19"
+    },
+    {
+     "id": "20261129-esp32-tinyllm",
+     "kind": "ai",
+     "t": "esp32-tinyllm：在 ESP32-S3 上运行 28.9M 参数 LLM 进行故事创作",
+     "d": "该项目允许用户通过串口输入开头行，ESP32-S3 在设备上生成故事，无需网络。技术亮点是使用 Gemma 风格的 Per-Layer Embeddings 将 25M 参数存储在 flash 中，仅 450 字节每 token 加载到 RAM。限制是模型仅训练在 TinyStories 上，只能继续文本，不能回答问题或执行其他任务。",
+     "hw": "ESP32-S3",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/manjunathshiva/esp32-tinyllm",
+     "stars": 14,
+     "created": "2026-08-03"
+    },
+    {
+     "id": "20261129-system-d-monitor",
+     "kind": "ai",
+     "t": "system-d-monitor：ESP32-S3打造触控式LLM推理服务器监控仪表盘",
+     "d": "SYSTEM-D Monitor是一款基于ESP32-S3的触控式仪表盘，专为LLM推理服务器设计，提供实时解码速度、缓存、队列等监控信息，无需服务器端设置，支持vLLM和TensorFold，自动检测多服务器，并提供丰富的颜色主题。",
+     "hw": "ESP32-S3开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/dicksondickson/system-d-monitor",
+     "stars": 13,
+     "created": "2026-11-02"
+    }
+   ]
   }
  ],
  "legacy": [
