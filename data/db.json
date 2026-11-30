@@ -3423,6 +3423,131 @@
      "created": "2026-11-02"
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "id": "20261130-samsung-washer-monitor-esphome",
+     "kind": "hw",
+     "t": "samsung-washer-monitor-esphome：本地监控三星洗衣机，无需替换原机固件",
+     "d": "本项目通过ESP32设备本地接收三星洗衣机的UART信号，实现本地监控，无需依赖三星云账户或替换原机固件。支持DC92-01950B和DC92-02395A两种控制板，但仅对指定型号洗衣机进行了测试，无法远程控制洗衣机。项目为实验性DIY项目，需谨慎操作。",
+     "hw": "ESP32开发板，DC92-01950B/DC92-02395A控制板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kralonur/samsung-washer-monitor-esphome",
+     "stars": 53,
+     "created": "2026-11-01"
+    },
+    {
+     "id": "20261130-esp32-c5-bruce-pcb",
+     "kind": "hw",
+     "t": "ESP32-c5-Bruce-PCB-：搭载丰富模块的定制ESP32-C5开发板",
+     "d": "这款定制ESP32-C5开发板集成了nRF24、CC1101、红外收发、Wi-Fi、蓝牙/BLE、TFT显示屏等功能模块，并提供Bruce固件支持，为开发者提供丰富的扩展性和灵活性。需要注意的是，在使用前需确认板子版本的相关引脚分配、电压等级和模块要求。",
+     "hw": "ESP32-C5开发板、nRF24、CC1101、红外收发模块、Wi-Fi、蓝牙/BLE、TFT显示屏",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/HACKTHON0/ESP32-c5-Bruce-PCB-",
+     "stars": 8,
+     "created": "2026-11-17"
+    },
+    {
+     "id": "20261130-pickupaudio",
+     "kind": "hw",
+     "t": "PickUpAudio：智能耳机架，拿起耳机自动切换音频输出",
+     "d": "PickUpAudio 是一款开源的智能耳机架，通过感应耳机拿起和放置的动作，自动切换音频输出设备。它使用 ESP32-C3 作为核心，配合 Windows 系统托盘应用程序，实现完全离线操作。项目目前处于开发中，硬件部分仍在完善中，需要更多贡献。",
+     "hw": "ESP32-C3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/lhw-lab/PickUpAudio",
+     "stars": 7,
+     "created": "2026-11-07"
+    },
+    {
+     "id": "20261130-open-simple-ha-display",
+     "kind": "hw",
+     "t": "open-simple-ha-display：ESP32打造智能家居触控显示",
+     "d": "基于ESP32-P4的智能家居触控显示，直接连接Home Assistant，展示设备状态，支持Zigbee设备控制，适合入门级用户打造智能家居体验，但部分功能仍处于测试阶段。",
+     "hw": "ESP32-P4",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/cyclemat/open-simple-ha-display",
+     "stars": 7,
+     "created": "2026-11-26"
+    },
+    {
+     "id": "20261130-sticky-os",
+     "kind": "hw",
+     "t": "sticky-os：打造磁吸电子纸板上的宁静应用",
+     "d": "Sticky OS 是一款为 Seeed reTerminal Sticky 磁吸电子纸板设计的免费开源 ESP32-S3 固件，提供时钟、天气、日历、笔记等十三种应用，支持语音输入，无需账户和云端服务，但仅支持 3.97 英寸的 reTerminal Sticky。",
+     "hw": "Seeed reTerminal Sticky",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Sticky-OS/sticky-os",
+     "stars": 6,
+     "created": "2026-11-12"
+    },
+    {
+     "id": "20261130-wozaine",
+     "kind": "ai",
+     "t": "wozaine：拍一下按钮，用你的声音陪爸妈聊天",
+     "d": "wozaine项目是为老人设计的AI陪聊小机器，基于ESP32-S3硬件，老人拍按钮即可听到克隆的声音陪聊天。手机端提供日报、对话记录和调教功能。技术亮点包括语音克隆和自建服务端，但需自行部署服务器，可能涉及语音API配置门槛。",
+     "hw": "ESP32-S3 小智固件",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/runliu2me/wozaine",
+     "stars": 23,
+     "created": "2026-11-19"
+    },
+    {
+     "id": "20261130-waveshare-ai-speaker-assistant",
+     "kind": "ai",
+     "t": "waveshare-ai-speaker-assistant：独立语音助手，本地唤醒词，实时语音交互",
+     "d": "这款独立ESP32-S3语音助手支持本地唤醒词、OpenAI实时语音交互，具备语音挂断和响应式LED灯。虽然功能强大，但作为原型机，可能存在一些稳定性问题。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/KMX415/waveshare-ai-speaker-assistant",
+     "stars": 13,
+     "created": "2026-09-16"
+    },
+    {
+     "id": "20261130-kivil",
+     "kind": "ai",
+     "t": "kivil：打造桌面AI助手，ESP32-S3助力智能生活",
+     "d": "开源项目Kıvıl基于ESP32-S3，提供桌面助手功能，包括天气、日程、语音交互等，但需要一定的编程基础和开发环境。",
+     "hw": "LILYGO T-Display-S3 / ESP32-S3R8",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/aserhat81/kivil",
+     "stars": 13,
+     "created": "2026-07-21"
+    },
+    {
+     "id": "20261130-p-for-llm",
+     "kind": "ai",
+     "t": "p-for-llm：ESP32-P4上运行的大参数LLM与智能体推理",
+     "d": "在ESP32-P4上实现离线180.9M参数的LLM和智能体推理，采用MoE + PLE架构，尽管USB连接让离线性存疑，但通过SD卡可完全独立运行。",
+     "hw": "WT9932P4-Tiny开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/cyfrit/p-for-llm",
+     "stars": 12,
+     "created": "2026-08-04"
+    },
+    {
+     "id": "20261130-esp32-llm",
+     "kind": "ai",
+     "t": "esp32-llm：在ESP32-S3上实现Llama-2模型，速度突破406 tok/s",
+     "d": "本项目在ESP32-S3微控制器上实现了Llama-2模型，通过优化算法和硬件加速，实现了每秒406个token的处理速度，显著提升了模型在嵌入式设备上的运行效率。然而，对于更复杂的模型和更大的数据集，仍需进一步优化。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/nikuson/esp32-llm",
+     "stars": 12,
+     "created": "2026-11-03"
+    }
+   ]
   }
  ],
  "legacy": [
