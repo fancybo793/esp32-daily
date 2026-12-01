@@ -3548,6 +3548,131 @@
      "created": "2026-11-03"
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "id": "20261201-t2can-waveshare-s3-can-2ch",
+     "kind": "hw",
+     "t": "t2can-waveshare-s3-can-2ch：免费固件支持ESP32-S3-CAN-2CH，适用于研究与学习",
+     "d": "提供免费固件支持微雪ESP32-S3-CAN-2CH/ESP32-S3-CAN-2CH-U板，适用于台架、代码审查和受控环境的研究与学习。固件直接向特斯拉CAN总线上发报文，非方向盘物理操作，禁止在公路上使用。",
+     "hw": "微雪ESP32-S3-CAN-2CH/ESP32-S3-CAN-2CH-U",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/zhangjunhou/t2can-waveshare-s3-can-2ch",
+     "stars": 57,
+     "created": "2026-11-27"
+    },
+    {
+     "id": "20261201-miot-ble-sdk",
+     "kind": "hw",
+     "t": "miot-ble-sdk：米家 BLE 设备嵌入式 SDK，实现米家 App 互操作性，支持 ESP32-C3",
+     "d": "米家 BLE 设备嵌入式 SDK，支持 MiBeacon 和 MIOT spec 协议，通过米家 App 反汇编和实测验证，实现与米家 App 的互操作性。适用于 ESP32-C3 开发板，但需注意仅限学习与研究使用。",
+     "hw": "ESP32-C3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/haohaozi328-arch/miot-ble-sdk",
+     "stars": 53,
+     "created": "2026-11-04"
+    },
+    {
+     "id": "20261201-pictochat-host",
+     "kind": "hw",
+     "t": "pictochat-host：打造Nintendo DS PictoChat房间",
+     "d": "本项目允许您从PC或Raspberry Pi上创建Nintendo DS的PictoChat房间，使用ESP32-C3作为无线通信模块，无需额外的监控模式适配器，支持Python和Rust两种编程语言，详细文档和协议说明让搭建过程更加清晰。",
+     "hw": "ESP32-C3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/LNYmachines/pictochat-host",
+     "stars": 53,
+     "created": "2026-11-12"
+    },
+    {
+     "id": "20261201-esp32-c5-display-epd-3-7inch-480x720",
+     "kind": "hw",
+     "t": "ESP32-C5-display-epd-3.7inch-480x720：打造离线桌面信息屏",
+     "d": "基于ESP32-C5的六色墨水屏社区固件，支持离线日历、天气缓存、SD相册等功能，实现桌面信息展示，无需持续联网。",
+     "hw": "ESP32-C5，EPD037A02墨水屏",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/tankey33/ESP32-C5-display-epd-3.7inch-480x720",
+     "stars": 12,
+     "created": "2026-11-22"
+    },
+    {
+     "id": "20261201-aitrip-esp32-s3-4848s040-alarmo-touchscr",
+     "kind": "hw",
+     "t": "AITRIP-ESP32-S3-4848S040-Alarmo-Touchscreen-Panel：基于ESPHome的",
+     "d": "将4英寸AITRIP/Guition ESP32-S3-4848S040触摸屏转变为壁挂式Alarmo键盘，支持Home Assistant。具备状态栏、PIN输入、布防/撤防按钮，屏幕在超时后休眠，除报警时保持开启。",
+     "hw": "AITRIP / Guition ESP32-S3-4848S040",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/sapperxl/AITRIP-ESP32-S3-4848S040-Alarmo-Touchscreen-Panel",
+     "stars": 6,
+     "created": "2026-11-30"
+    },
+    {
+     "id": "20261201-khkt27",
+     "kind": "ai",
+     "t": "KHKT27：让 ESP32-S3 在本地完成农产品分拣",
+     "d": "KHKT27 面向农产品采后分拣，尝试用微控制器识别成熟度与病害，减少人工分拣的工作量和不一致性。项目在 ESP32-S3 上运行全整数 INT8 量化的 YOLOv8n，输入为 192×192 RGB 图像，并以零云端处理为目标。技术亮点是将视觉推理部署到边缘设备；真实门槛是需要在有限的单片机资源上运行模型，且配置了 8MB OPI PSRAM。",
+     "hw": "ESP32-S3、8MB OPI PSRAM",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/Im-xRay/KHKT27",
+     "stars": 16,
+     "created": "2026-11-20"
+    },
+    {
+     "id": "20261201-esp32-gpio-llm",
+     "kind": "ai",
+     "t": "esp32-gpio-llm：ESP32上运行的312K参数语言模型，实现自然语言GPIO控制",
+     "d": "ESP32上运行的312K参数语言模型，将英语转换为GPIO命令，无需WiFi、云服务或API密钥。项目运行在ESP32-S3上，支持自然语言接口控制GPIO引脚，但存在一定误操作率。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/manjunathshiva/esp32-gpio-llm",
+     "stars": 12,
+     "created": "2026-08-04"
+    },
+    {
+     "id": "20261201-esp32s3-super-mini-ai",
+     "kind": "ai",
+     "t": "esp32s3-Super-mini-AI：ESP32-S3上运行的本地化生成式微Transformer",
+     "d": "在ESP32-S3上实现无需外部PSRAM的设备级生成式微Transformer（LLM），实现本地化运行，集成WiFi Web UI，挑战最小2元开发板上的神经文本生成。",
+     "hw": "ESP32-S3 Super Mini开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Ngducok/esp32s3-Super-mini-AI",
+     "stars": 12,
+     "created": "2026-08-19"
+    },
+    {
+     "id": "20261201-proton-ai-core-vision-plus",
+     "kind": "ai",
+     "t": "proton-ai-core-vision-plus：集摄像头、IMU、安全元件于一身的ESP32开发板",
+     "d": "Proton AI Core Vision+ 是一款集成了摄像头、IMU、安全元件等功能的ESP32开发板，支持Wi-Fi连接，适用于计算机视觉和物联网项目。虽然目前处于功能原型阶段，但已通过测试并运行开源固件，为开发者提供了丰富的硬件资源和开发环境。",
+     "hw": "ESP32-S3 camera dev board，OV5640 5MP摄像头，ICM-42670-P IMU，ATECC608B secure element",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Protonverse-Labs/proton-ai-core-vision-plus",
+     "stars": 12,
+     "created": "2026-08-10"
+    },
+    {
+     "id": "20261201-moumantai",
+     "kind": "ai",
+     "t": "moumantai：跨设备个人应用的自托管运行时",
+     "d": "Moumantai是一个开源的自托管运行时，支持个人应用在多种设备上运行，通过可靠的代码和LLM智能代理实现跨屏幕适应。它允许用户一次描述应用，然后在不同的设备上展示，但需要一定的编程基础。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/xiang-deng/moumantai",
+     "stars": 10,
+     "created": "2026-06-22"
+    }
+   ]
   }
  ],
  "legacy": [
