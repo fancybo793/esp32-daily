@@ -3673,6 +3673,131 @@
      "created": "2026-06-22"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "id": "20261203-esp32-euicc",
+     "kind": "hw",
+     "t": "esp32-euicc：将ESP32打造成消费者eUICC",
+     "d": "将ESP32-S3升级为消费者eUICC，支持远程SIM配置，无需额外PSRAM，但仅限于测试环境使用。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/cyyself/esp32-euicc",
+     "stars": 57,
+     "created": "2026-11-29"
+    },
+    {
+     "id": "20261203-glowmap",
+     "kind": "hw",
+     "t": "GlowMap：为WS281x灯带提供Twinkly风格的控制，支持手机摄像头映射和形状感知效果",
+     "d": "GlowMap是一款iOS应用，使用SwiftUI开发，能够通过手机摄像头映射WS281x灯带的每个LED，并实现形状感知效果。支持在手机上计算效果或上传至WLED，由ESP32自主运行。虽然功能强大，但UI界面为俄语，可能对非俄语用户造成一定限制。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Norgik/GlowMap",
+     "stars": 4,
+     "created": "2026-10-24"
+    },
+    {
+     "id": "20261203-esp32s3-network-audio",
+     "kind": "hw",
+     "t": "esp32s3-network-audio：ESP32-S3打造Wi-Fi音频接收器，支持AirPlay 2、DLNA、",
+     "d": "ESP32-S3网络音频接收器，支持AirPlay 2、DLNA、USB DAC输出，并配备音乐律动灯光。项目基于ESP-IDF v6.1构建，适用于16MB Flash、8MB Octal PSRAM的板卡。需连接USB DAC，并设置Wi-Fi，操作相对复杂。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/coulatc/esp32s3-network-audio",
+     "stars": 4,
+     "created": "2026-11-21"
+    },
+    {
+     "id": "20261203-devkit-fake-pod-nano-pro",
+     "kind": "hw",
+     "t": "devkit-fake_pod_nano_pro：便携Hi-Fi，ESP32-S31口袋音乐播放器",
+     "d": "FAKE POD NANO PRO S31是一款集ESP32-S31主控、CS43131解码耳放和460x460 AMOLED屏幕于一体的便携Hi-Fi开发套件。支持本地音乐播放、USB声卡和蓝牙音频传输，但受限于硬件，最高采样率仅为96 kHz。",
+     "hw": "ESP32-S31，CS43131 DAC/amp，460x460 AMOLED",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/osptek/devkit-fake_pod_nano_pro",
+     "stars": 4,
+     "created": "2026-11-10"
+    },
+    {
+     "id": "20261203-esp32p4-waveshare-micropython",
+     "kind": "hw",
+     "t": "esp32p4-waveshare-micropython：深度定制微雪ESP32-P4-WIFI6开发套件",
+     "d": "为微雪ESP32-P4-WIFI6开发套件提供深度定制的MicroPython驱动和测试系统，支持高性能多媒体管线和双核RISC-V处理器，但板载USB TO UART接口存在已知问题。",
+     "hw": "ESP32-P4-WIFI6-Touch-LCD-7B-C",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/butailiangdeguang/esp32p4-waveshare-micropython",
+     "stars": 4,
+     "created": "2026-10-21"
+    },
+    {
+     "id": "20261203-home-mate",
+     "kind": "ai",
+     "t": "home-mate：纯Rust边缘语音大脑，全双工S2S，Linux、ESP32-S3与Android网关",
+     "d": "Home Mate项目基于纯Rust开发，实现了边缘语音大脑和Vue 3控制台，支持全双工S2S通信，适用于Linux、ESP32-S3和Android网关。项目虽功能强大，但需要一定的Rust编程基础。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/yes999zc/home-mate",
+     "stars": 127,
+     "created": "2026-11-22"
+    },
+    {
+     "id": "20261203-revelix",
+     "kind": "ai",
+     "t": "revelix：AI赋能，一键逆向解析",
+     "d": "Revelix 是一款AI赋能的逆向工程平台，支持135种工具，包括Ghidra反编译器、Rust、.NET、Java/Android、iOS、Python、WebAssembly等，无需Java或Python环境。但需注意，它不支持ESP32固件逆向。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/isneoz1/revelix",
+     "stars": 10,
+     "created": "2026-11-26"
+    },
+    {
+     "id": "20261203-ai-passport-bambu-pet",
+     "kind": "ai",
+     "t": "ai-passport-bambu-pet：让工牌化身陪伴打印机的萌宠线线",
+     "d": "本项目将 AI Passport 工牌转化为萌宠「线线」，陪伴拓竹打印机工作。支持6种状态动画、耗材颜色跟随、多台打印机管理、休眠模式等。技术亮点包括流式过滤 MQTT 报文以适应低内存 ESP32-C3。限制：仅支持 ESP32-C3，无 PSRAM，且不支持隐藏 Wi-Fi 和企业认证 Wi-Fi。",
+     "hw": "ESP32-C3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kelvinchanjl/ai-passport-bambu-pet",
+     "stars": 6,
+     "created": "2026-10-23"
+    },
+    {
+     "id": "20261203-wildlife-monitoring",
+     "kind": "ai",
+     "t": "wildlife-monitoring：利用ESP32和AI技术实现野生动物监测与分类",
+     "d": "该项目利用ESP32摄像头和PIR传感器进行野生动物监测，通过NestJS API和Python AI进行物种分类，并通过RabbitMQ实现数据传输。项目使用PostgreSQL进行数据持久化，并构建了React前端界面。然而，目前项目尚未实现认证和响应过滤功能，限制了其应用范围。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/MicheleGravagnone/wildlife-monitoring",
+     "stars": 2,
+     "created": "2026-11-01"
+    },
+    {
+     "id": "20261203-agriguard",
+     "kind": "ai",
+     "t": "Agriguard：Agriguard: AI作物病害检测处方系统",
+     "d": "上传叶子照片，AI自动识别病害，匹配处方数据库，计算农场剂量，农艺师审批后解锁订单。ESP32实时读取土壤湿度、湿度、温度、雨量、光照数据。技术亮点包括AI图像分类和剂量计算，但需农艺师批准，可能延误处理时间。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/abhinavpothur/Agriguard",
+     "stars": 2,
+     "created": "2026-10-29"
+    }
+   ]
   }
  ],
  "legacy": [
