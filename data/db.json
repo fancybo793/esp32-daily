@@ -3798,6 +3798,131 @@
      "created": "2026-10-29"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "id": "20261204-p4can-universal-noreboot-plus",
+     "kind": "hw",
+     "t": "P4can-universal-noreboot-plus：集成特斯拉CAN网关，支持Wi-Fi 6与防重启功能",
+     "d": "基于ESP32-P4打造，支持特斯拉CAN网关功能，集成Wi-Fi 6与防重启技术，提升网络稳定性和系统可靠性，同时支持多种硬件配置，满足不同应用需求。",
+     "hw": "ESP32-P4、ESP32-C5、ESP32-C6",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/VictorHall6055/P4can-universal-noreboot-plus",
+     "stars": 54,
+     "created": "2026-11-27"
+    },
+    {
+     "id": "20261204-micro-electronics",
+     "kind": "hw",
+     "t": "micro-electronics：ESP32-S3打造仪表盘显示解决方案",
+     "d": "本仓库提供ESP32-S3的仪表盘显示固件和硬件文档，涵盖多种项目，包括触摸屏CAN引擎仪表、双仪表CAN、带按钮的双仪表等，支持多种硬件配置，但需注意部分项目处于规划阶段。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/joel-g/micro-electronics",
+     "stars": 13,
+     "created": "2026-10-30"
+    },
+    {
+     "id": "20261204-air-mouse",
+     "kind": "hw",
+     "t": "AIR-Mouse：基于ESP32-C3 SuperMini打造无线蓝牙手势鼠标",
+     "d": "利用ESP32-C3 SuperMini和MPU6050陀螺仪打造DIY无线蓝牙手势鼠标，实现手部动作控制鼠标光标，配备左右点击按钮。运动校准、死区过滤和流畅的鼠标控制，但需注意硬件连接和编程基础。",
+     "hw": "ESP32-C3 SuperMini，MPU6050陀螺仪模块，左右按钮",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/Yukiene404/AIR-Mouse",
+     "stars": 6,
+     "created": "2026-11-14"
+    },
+    {
+     "id": "20261204-vision-guided-laser-turret",
+     "kind": "hw",
+     "t": "vision-guided-laser-turret：基于ESP32的视觉引导激光炮塔",
+     "d": "本项目打造了一款视觉引导的激光炮塔，利用ESP32-CAM通过以太网传输VGA视频至PC端，运行自训练YOLOv8检测器，控制另一ESP32通过串口驱动步进电机瞄准并发射激光。技术亮点在于视觉引导与激光控制，但可能面临复杂场景下的目标识别挑战。",
+     "hw": "ESP32-CAM，步进电机",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/engineerdiaa/vision-guided-laser-turret",
+     "stars": 5,
+     "created": "2026-09-10"
+    },
+    {
+     "id": "20261204-led-sync-controller",
+     "kind": "hw",
+     "t": "LED-Sync-Controller：实时同步屏幕与LED灯光，打造个性化智能氛围灯系统",
+     "d": "LED CNTRL 是一款基于 ESP32 的智能 Ambilight 系统，可实时同步电脑屏幕颜色和音频，实现多显示器支持、音频可视化、自定义灯光效果等功能。虽然目前处于原型阶段，尚未经过硬件测试，但已具备丰富的功能和友好的桌面应用界面。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/keynes077/LED-Sync-Controller",
+     "stars": 4,
+     "created": "2026-11-11"
+    },
+    {
+     "id": "20261204-sky-memo",
+     "kind": "ai",
+     "t": "sky-memo：便携式语音笔记，ESP32-S3电子纸应用",
+     "d": "SKY项目为ESP32-S3电子纸打造便携式语音笔记解决方案，通过简单的手势和语音交互，将录音转换为文字，并自动分类存储至SD卡。项目虽小，但涉及语音识别、自然语言处理等技术，对入门者来说具有一定的挑战。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/sunsky007007-tech/sky-memo",
+     "stars": 111,
+     "created": "2026-11-17"
+    },
+    {
+     "id": "20261204-claude-pcb-designer",
+     "kind": "ai",
+     "t": "claude-pcb-designer：AI赋能的PCB设计利器",
+     "d": "基于Python开发的PCB设计技能，集设计、审查、计算、DFM和制造发布于一体。支持Codex、Claude Code、KiCad等工具，通过确定性计算和发布审计确保设计质量，但需注意，涉及关键领域的设计仍需人工审核。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/SPREsxm/claude-pcb-designer",
+     "stars": 25,
+     "created": "2026-06-19"
+    },
+    {
+     "id": "20261204-orbe",
+     "kind": "ai",
+     "t": "orbe：AI代理硬件模拟器，实时测试电路",
+     "d": "orbe是一款硬件模拟器，允许AI代理在构建前通过模拟电路运行真实的Arduino和ESP32-S3固件。它支持从命令行驱动，并可在3D视图中实时观察电路。尽管功能强大，但需要curl支持才能使用。",
+     "hw": "Arduino Nano, Arduino Uno, ESP32-S3 DevKitC-1",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/orbefab/orbe",
+     "stars": 18,
+     "created": "2026-11-01"
+    },
+    {
+     "id": "20261204-misspoppyrabbit",
+     "kind": "ai",
+     "t": "misspoppyrabbit：ADHD友好会议提醒与生产力工具",
+     "d": "Miss Poppy Rabbit 是为 M5Stack Cardputer 设计的本地口袋助手操作系统，提供 ADHD 友好的会议提醒、议程、任务管理、番茄钟、语音笔记和实时 Web UI。技术亮点是完全本地化，无需云服务，数据存储在 microSD 卡上。限制是依赖 microSD 卡存储，可能面临容量问题。",
+     "hw": "M5Stack Cardputer",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/SebasPinto/misspoppyrabbit",
+     "stars": 11,
+     "created": "2026-08-14"
+    },
+    {
+     "id": "20261204-techwithpi-ai-eye-xiaozhi-esp32s3cam",
+     "kind": "ai",
+     "t": "TechWithPi-AI-Eye-xiaozhi-esp32s3Cam：AI赋能，ESP32-S3智能视觉助手",
+     "d": "TechWithPi AI Eye基于ESP32-S3 CAM，搭载Xiaozhi固件，实现智能视觉辅助功能。通过AI技术，它能观察、捕捉并理解周围环境，但需要一定的编程基础进行固件编译和配置。",
+     "hw": "ESP32-S3 CAM",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/TechWithPi/TechWithPi-AI-Eye-xiaozhi-esp32s3Cam",
+     "stars": 10,
+     "created": "2026-06-19"
+    }
+   ]
   }
  ],
  "legacy": [
