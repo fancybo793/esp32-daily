@@ -4048,6 +4048,131 @@
      "created": "2026-08-11"
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "id": "20261206-p4can-companion",
+     "kind": "hw",
+     "t": "p4can-companion：P4-CAN 原生 iOS/macOS 控制台，支持 ESP32-P4 和 T2CAN",
+     "d": "为 ESP32-P4 和 T2CAN Universal 提供原生 iOS/macOS 控制台，支持多种 CAN 状态和车辆外观显示，SwiftUI + UIKit 开发，直接从设备 HTTP API 获取状态，需适配特定硬件。",
+     "hw": "ESP32-P4，T2CAN Universal",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Kaiser-DMr/p4can-companion",
+     "stars": 54,
+     "created": "2026-11-17"
+    },
+    {
+     "id": "20261206-chibi-pomodoro",
+     "kind": "hw",
+     "t": "Chibi-Pomodoro：桌面小帮手，学习游戏化",
+     "d": "Chibi 是一款将学习转化为游戏的桌面小帮手。它采用 ESP32-S3 芯片和 Waveshare 3.49 英寸触摸显示屏，通过翻转和倾斜操作实现番茄工作法、待办事项清单和任务完成功能。3D 打印外壳和浏览器模拟器让用户无需硬件即可体验。",
+     "hw": "ESP32-S3 开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/juncho26/Chibi-Pomodoro",
+     "stars": 7,
+     "created": "2026-11-07"
+    },
+    {
+     "id": "20261206-esp32-wifi-radar",
+     "kind": "hw",
+     "t": "esp32-wifi-radar：无需摄像头、麦克风，仅用Wi-Fi即可感知房间内人员移动",
+     "d": "该项目利用M5Stack CoreS3开发板，通过Wi-Fi信号感知房间内人员移动，无需摄像头、麦克风或网络连接。技术亮点在于利用ESP32-S3的Wi-Fi信道状态信息，通过发送探询请求获取路由器反馈的CSI数据，从而检测到人员移动。但受限于Wi-Fi信号强度和反射环境，可能无法在所有场景下准确感知。",
+     "hw": "M5Stack CoreS3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/justinmclean/esp32-wifi-radar",
+     "stars": 6,
+     "created": "2026-11-29"
+    },
+    {
+     "id": "20261206-air-desk-buddy-firmware",
+     "kind": "hw",
+     "t": "air-desk-buddy-firmware：桌面CO₂监测，emoji表情实时反馈空气状况",
+     "d": "基于ESP32-2432S028R和Sensirion SCD41传感器，实现桌面CO₂监测，通过emoji表情直观显示空气质量，支持3小时图表、温湿度显示，可通过手机QR码快速设置WiFi，界面流畅，无闪烁。",
+     "hw": "ESP32-2432S028R，Cheap Yellow Display，Sensirion SCD41",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/thanhtrungit97/air-desk-buddy-firmware",
+     "stars": 5,
+     "created": "2026-10-25"
+    },
+    {
+     "id": "20261206-esp32-ir-finger-tracker",
+     "kind": "hw",
+     "t": "esp32-ir-finger-tracker：实时追踪VR手柄四指，精准度高，响应速度快",
+     "d": "本项目利用ESP32红外摄像头实现VR控制器（Quest 3）的实时四指追踪，支持Valve Index风格的4指追踪，精度高，响应速度快，无需PyTorch依赖，适用于VR游戏和VRChat等平台。",
+     "hw": "ESP32-CAM / ESP32-S3-CAM",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/MantraChen/esp32-ir-finger-tracker",
+     "stars": 4,
+     "created": "2026-12-03"
+    },
+    {
+     "id": "20261206-esphome-zectrix-note4-va",
+     "kind": "ai",
+     "t": "esphome-zectrix-note4-va：智能语音助手，纸屏互动新体验",
+     "d": "为Zectrix Note 4电子纸设备打造，集成Home Assistant语音助手，支持设备唤醒词，实现语音问答，答案在纸屏上显示，节能环保，但项目仍在开发中。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/MichalZaniewicz/esphome-zectrix-note4-va",
+     "stars": 19,
+     "created": "2026-11-17"
+    },
+    {
+     "id": "20261206-esp32-voice-memory",
+     "kind": "ai",
+     "t": "esp32-voice-memory：基于ESP32的语音交互机器人，本地存储，智能便捷",
+     "d": "ESP32语音记忆助手，实现语音对话、待办管理、知识存储等功能，数据本地存储，无需网络也能使用，但单色墨水屏限制了显示效果。",
+     "hw": "ESP32-S3，Waveshare ESP32-S3-ePaper-1.54 V2",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/sunsky007007-tech/esp32-voice-memory",
+     "stars": 12,
+     "created": "2026-12-03"
+    },
+    {
+     "id": "20261206-vanguard-lora-based-hazard-monitoring-sy",
+     "kind": "ai",
+     "t": "Vanguard---LoRa-based-Hazard-Monitoring-System：基于ESP32的工业物联网",
+     "d": "VANGUARD利用ESP32和多种传感器数据，实时监测气体泄漏、火灾风险和空气质量，集成了LoRa、SPIFFS、蓝牙和Web仪表盘，实现可靠警报、离线记录、移动监控和远程可视化。项目虽具创新性，但对传感器选择和数据处理有一定技术要求。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/annapooraniramesh1270/Vanguard---LoRa-based-Hazard-Monitoring-System",
+     "stars": 9,
+     "created": "2026-08-18"
+    },
+    {
+     "id": "20261206-gridsetup",
+     "kind": "ai",
+     "t": "GridSetup：本地AI智能代理，81工具集成，支持ESP32",
+     "d": "GRID v3是一款本地AI智能代理，集成了81种工具，包括OSINT、网络、SDR、卫星追踪等，支持Compose Desktop和Android客户端。项目基于Python开发，对硬件要求不高，但需要一定的编程基础。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/rounakagrawal7/GridSetup",
+     "stars": 9,
+     "created": "2026-07-30"
+    },
+    {
+     "id": "20261206-esp32-s3-groq-voice-assistant",
+     "kind": "ai",
+     "t": "ESP32-S3-GROQ-Voice-Assistant：一键语音助手，ESP32-S3上实现语音交互",
+     "d": "ESP32-S3搭载完整语音助手，按键说话即可得到回应。语音识别、语言模型和语音合成均运行在Groq上，仅需一个免费API。项目要求PSRAM禁用，需注意麦克风和放大器的连接。",
+     "hw": "ESP32-S3开发板、INMP441麦克风、MAX98357A放大器",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/techiesms/ESP32-S3-GROQ-Voice-Assistant",
+     "stars": 8,
+     "created": "2026-09-12"
+    }
+   ]
   }
  ],
  "legacy": [
