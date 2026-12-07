@@ -4173,6 +4173,131 @@
      "created": "2026-09-12"
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "id": "20261207-esp32-wifi-breathing",
+     "kind": "hw",
+     "t": "esp32-wifi-breathing：无需传感器，Wi-Fi即可监测呼吸",
+     "d": "这款基于M5Stack CoreS3的ESP32项目，通过Wi-Fi监测呼吸，无需摄像头、麦克风或传感器，无需网络连接。只需静坐在CoreS3与路由器之间，即可实时显示呼吸波形和呼吸次数。技术亮点在于利用路由器信道状态信息，通过分析呼吸引起的频率变化来计数。但需注意，监测效果受用户动作影响，需保持静止。",
+     "hw": "M5Stack CoreS3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/justinmclean/esp32-wifi-breathing",
+     "stars": 8,
+     "created": "2026-11-30"
+    },
+    {
+     "id": "20261207-yoradio-s31-5inch",
+     "kind": "hw",
+     "t": "yoRadio-S31-5inch：ESP32-S31打造5寸智能网络收音机",
+     "d": "基于ESP32-S31的5寸网络收音机，支持蓝牙音频输出，内置ES8389编解码器和放大器，提供丰富的功能如网络界面、天气信息、VU表等，但需要一定的编程基础进行配置。",
+     "hw": "ESP32-S31",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/JmanNZ/yoRadio-S31-5inch",
+     "stars": 6,
+     "created": "2026-12-06"
+    },
+    {
+     "id": "20261207-airlink",
+     "kind": "hw",
+     "t": "airlink：蓝牙mesh与LoRa节点中继，实现跨距离通信",
+     "d": "Airlink为ESP32开发板提供中继节点固件，支持蓝牙mesh和LoRa技术，实现手机间的跨距离通信。它不仅中继蓝牙mesh数据包，还能通过LoRa连接远距离节点，无需手机直接参与，但需注意其固件更新功能尚未完整。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/areebahmeddd/airlink",
+     "stars": 5,
+     "created": "2026-11-08"
+    },
+    {
+     "id": "20261207-fishing-line-counter",
+     "kind": "hw",
+     "t": "fishing-line-counter：基于ESP32-C3的鱼线计米器，DIY项目，无需定制PCB",
+     "d": "本项目利用ESP32-C3、霍尔传感器和OLED显示屏，打造了一个可打印、装配和修改的鱼线计米器。它无需定制PCB，支持USB-C供电，并通过霍尔传感器和磁铁的配合来累计鱼线长度，操作简便。",
+     "hw": "ESP32-C3 SuperMini, 0.96英寸SSD1306 I²C OLED, 霍尔传感器",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/KamiOrz/fishing-line-counter",
+     "stars": 4,
+     "created": "2026-11-07"
+    },
+    {
+     "id": "20261207-nasahackathon2026",
+     "kind": "hw",
+     "t": "nasahackathon2026：太空任务宇航员健康监测软件",
+     "d": "结合3D飞船和ESP32传感器模拟，实现宇航员健康监测，提供可视化健康评估、AI辅助、游戏化锻炼和紧急协调功能。目前原型运行本地，存储测量数据在SQLite数据库。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Silver369dragon/nasahackathon2026",
+     "stars": 4,
+     "created": "2026-11-14"
+    },
+    {
+     "id": "20261207-buddyface",
+     "kind": "ai",
+     "t": "BuddyFace：为语音助手打造可定制动画面部",
+     "d": "为语音助手打造的可定制动画面部，采用ESP32-S3或ESP32-P4硬件，配合GC9A01圆屏和LVGL表情动画，支持设备唤醒词和流式语音，通过BLE和Wi-Fi进行设置。项目虽提供详细文档，但需具备一定的硬件焊接和编程基础。",
+     "hw": "ESP32-S3 / ESP32-P4，GC9A01，LVGL",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/olli-ai/BuddyFace",
+     "stars": 8,
+     "created": "2026-09-25"
+    },
+    {
+     "id": "20261207-olivia-ai",
+     "kind": "ai",
+     "t": "olivia-ai：Olivia模拟ESP32设备，实现多AI助手协同",
+     "d": "Olivia是一款基于浏览器的虚拟ESP32设备，模拟官方 Xiaozhi ESP32 硬件设备，支持WebSocket连接，并具备实时摄像头预览、照片上传等功能。它将多个AI助手集成在一个平台中，每个助手拥有独立的历史记录、配对和设置，用户只需管理助手而非设备。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/roalfb/olivia-ai",
+     "stars": 8,
+     "created": "2026-07-04"
+    },
+    {
+     "id": "20261207-voice-wearable-pendant-offline-inference",
+     "kind": "ai",
+     "t": "Voice-Wearable-Pendant-Offline-inference：基于ESP32的离线语音AI穿戴式吊坠",
+     "d": "该项目是一款基于ESP32的离线语音AI穿戴式吊坠，通过触控说话功能实现语音输入，结合Android手机进行语音识别、本地语言模型推理、语音合成以及加密笔记存储。项目亮点在于完全离线处理，保护用户隐私，但需要用户具备一定的编程基础来开发Android应用。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Mayankpratapsingh022/Voice-Wearable-Pendant-Offline-inference",
+     "stars": 7,
+     "created": "2026-08-06"
+    },
+    {
+     "id": "20261207-intellithings",
+     "kind": "ai",
+     "t": "IntelliThings：从物联网到人工智能物联网",
+     "d": "IntelliThings项目通过ESP32-C6传感器节点、Home Assistant和基于MCP的LLM智能代理，打造了从物联网到人工智能物联网的智能家居伴侣系统。它不仅实现了自动化的家居控制，还通过智能推理和决策，提升了家居的智能化水平，但同时也面临着需要编写复杂逻辑的挑战。",
+     "hw": "ESP32-C6",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/embedded-purdue/IntelliThings",
+     "stars": 7,
+     "created": "2026-09-20"
+    },
+    {
+     "id": "20261207-rio-xiao-esp32-s3-gemini-live-voice-assi",
+     "kind": "ai",
+     "t": "RIO-XIAO-ESP32-S3-Gemini-Live-Voice-Assistant：全独立ESP32-S3语音助",
+     "d": "RIO-XIAO-ESP32-S3-Gemini-Live-Voice-Assistant是一款基于ESP32-S3的独立语音助手，支持全双工语音通话、视觉识别、音乐播放等功能，无需手机或电脑，仅通过Wi-Fi即可实现。其亮点在于真正的全双工通话，麦克风始终开启，即使语音助手在说话时也能随时打断。此外，它还具有视觉识别功能，可以读取新闻，并通过OLED屏幕显示信息。",
+     "hw": "ESP32-S3开发板，MAX98357A音频放大器，PDM麦克风，OLED显示屏",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/mk14ray/RIO-XIAO-ESP32-S3-Gemini-Live-Voice-Assistant",
+     "stars": 7,
+     "created": "2026-09-12"
+    }
+   ]
   }
  ],
  "legacy": [
