@@ -4298,6 +4298,131 @@
      "created": "2026-09-12"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "id": "20261208-circuitplan-com",
+     "kind": "hw",
+     "t": "circuitplan.com：将电路图转换为面包板布局",
+     "d": "CircuitPlan项目将电路图转换为可逐步构建的面包板布局，支持多种电路元件，包括ESP32开发板，无需账号即可免费使用，但并非模拟器，需注意电路连接的正确性。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/boraiks/circuitplan.com",
+     "stars": 104,
+     "created": "2026-12-02"
+    },
+    {
+     "id": "20261208-xiaomihub",
+     "kind": "hw",
+     "t": "xiaomihub：轻量级小米中枢备网关，实现离线扫码提密钥与ESP32代理",
+     "d": "为Home Assistant OS、通用Linux与macOS提供小米中枢备网关、容灾网关与纯本地蓝牙/Mesh 2.0网关功能，支持离线扫码提取密钥、ESP32代理，并具备极低内存占用与单进程统一守护特性，但需遵守个人非商用原样自用的许可声明。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/elvin-li/xiaomihub",
+     "stars": 83,
+     "created": "2026-11-30"
+    },
+    {
+     "id": "20261208-textdeck",
+     "kind": "hw",
+     "t": "TextDeck：跨平台文本输入工具，支持多种输入方式",
+     "d": "TextDeck是一款Windows平台的文本输入工具，支持通过虚拟HID键盘、物理ESP32-S3 USB HID设备或Win32 SendInput API输入文本。它包含多种输入映射，如键盘、鼠标、游戏手柄等，无需付费、激活或收集用户数据。但需要注意的是，它不支持所有Unicode字符的输入。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ookoukibob/TextDeck",
+     "stars": 67,
+     "created": "2026-10-29"
+    },
+    {
+     "id": "20261208-trrn",
+     "kind": "hw",
+     "t": "Trrn：将安卓手机变身家庭蜂窝网关",
+     "d": "Trrn项目将安卓手机变为家庭蜂窝网关，实现双向通话、CallKit UI、双SIM控制，并通过Wi-Fi/UDP与iPhone同步短信。项目处于实验阶段，需ESP32板支持音频传输，且未在所有手机上验证。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/UserJoo9/Trrn",
+     "stars": 28,
+     "created": "2026-11-24"
+    },
+    {
+     "id": "20261208-esp32-airdrop",
+     "kind": "hw",
+     "t": "esp32-airdrop：ESP32-C5实现AirDrop，iOS设备无需安装软件即可传输文件",
+     "d": "ESP32-C5实现AirDrop功能，iOS设备无需安装软件即可使用系统自带的隔空投送功能将文件发送到Windows中，支持反向传输，实测速度可达800KiB/s，项目分为Web端、ESP32-C5固件和Windows端三部分。",
+     "hw": "ESP32-C5",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Curtion/esp32-airdrop",
+     "stars": 10,
+     "created": "2026-12-06"
+    },
+    {
+     "id": "20261208-deskbot",
+     "kind": "ai",
+     "t": "deskbot：基于ESP32-S3的桌面机器人，集成AMOLED显示与语音助手功能",
+     "d": "这款开源桌面机器人Deskbot采用ESP32-S3芯片和AMOLED显示屏，具备语音交互功能，通过Grok Voice实现对话，同时配合伺服电机实现动作。目前机器人设计仍在完善中，如CAD设计和NFC功能尚未最终确定。",
+     "hw": "ESP32-S3，AMOLED显示屏，Grok Voice模块，MG90S金属齿轮微型伺服电机",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/summer-exe/deskbot",
+     "stars": 11,
+     "created": "2026-12-07"
+    },
+    {
+     "id": "20261208-ai-passport-xiaozhi-custom",
+     "kind": "ai",
+     "t": "ai-passport-xiaozhi-custom：AI PASSPORT小智版，语音交互，中文字体优化",
+     "d": "专为ESP32-C3/8MB板卡打造，集成小智交互固件，支持语音控制和完整中文字体，优化设备资源。无需复杂配置，即可实现智能语音交互体验。",
+     "hw": "ESP32-C3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/arraylee/ai-passport-xiaozhi-custom",
+     "stars": 6,
+     "created": "2026-11-06"
+    },
+    {
+     "id": "20261208-cyd-ai-companion",
+     "kind": "ai",
+     "t": "CYD_AI_Companion：基于ESP32的AI触控伴侣，实现Wi-Fi连接与Groq聊天API",
+     "d": "本项目基于ESP32-2432S028开发板，利用Wi-Fi连接和Groq聊天API，打造了一款触控式AI伴侣。它支持320x240显示屏，并提供Graphite、Midnight和Light三种主题选择。项目使用PlatformIO进行构建，并要求配置Wi-Fi和API设置。需要注意的是，固件会验证Groq的HTTPS证书，确保安全连接。",
+     "hw": "ESP32-2432S028",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/okyanus-11/CYD_AI_Companion",
+     "stars": 6,
+     "created": "2026-11-05"
+    },
+    {
+     "id": "20261208-s-e-ai",
+     "kind": "ai",
+     "t": "s-e-ai：为ESP32和RP2040提供嵌入式神经网络训练与执行库",
+     "d": "Seai库为ESP32和RP2040提供C++神经网络训练和执行功能，支持本地设备学习、模型存储和传输，但AVR平台如Arduino Uno暂不支持。",
+     "hw": "ESP32、Raspberry Pi Pico",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/brunomakeram/s-e-ai",
+     "stars": 5,
+     "created": "2026-10-31"
+    },
+    {
+     "id": "20261208-malecns-quadruped",
+     "kind": "ai",
+     "t": "MaleCNS-Quadruped：真实果蝇大脑驱动的四足机器人",
+     "d": "MaleCNS-Quadruped项目利用166k神经元构成的MaleCNS v1.0连接组，通过GPU模拟真实果蝇大脑，驱动ESP32四足机器人进行避障、转向和行走。项目展示了计算神经科学与机器人技术的结合，但需要高性能GPU支持。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/VaibhavBansa1/MaleCNS-Quadruped",
+     "stars": 3,
+     "created": "2026-11-12"
+    }
+   ]
   }
  ],
  "legacy": [
