@@ -4423,6 +4423,131 @@
      "created": "2026-11-12"
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "id": "20261209-esp32-os",
+     "kind": "hw",
+     "t": "ESP32-OS：基于ESP32-P4的KolibriOS兼容操作系统，原生触控体验",
+     "d": "ESP32-OS是一款运行在ESP32-P4上的KolibriOS兼容操作系统，支持触控操作、Wi-Fi 6和JavaScript浏览器。它使用Rust语言重写了KolibriOS的系统功能，同时支持NetSurf浏览器和四款游戏。尽管其性能出色，但仅限于触控操作。",
+     "hw": "ESP32-P4",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/TheUnkn0wnC0DE/ESP32-OS",
+     "stars": 54,
+     "created": "2026-11-22"
+    },
+    {
+     "id": "20261209-esp32c5-rf-gadget",
+     "kind": "hw",
+     "t": "esp32c5-rf-gadget：基于ESP32-C5的RF频谱扫描设备",
+     "d": "ESP32-C5 RF Gadget是一款基于Seeed XIAO ESP32-C5和GC9A01圆屏的桌面RF频谱扫描设备，可自主扫描2.4/5GHz频段并显示结果，支持PySide6桌面应用进行数据分析和导出，源自ESPARGOS/esp-sdr项目，适合进阶用户。",
+     "hw": "Seeed XIAO ESP32-C5，GC9A01圆屏",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Atul-8/esp32c5-rf-gadget",
+     "stars": 7,
+     "created": "2026-11-23"
+    },
+    {
+     "id": "20261209-nm-epd-420",
+     "kind": "hw",
+     "t": "NM-EPD-420：集成多种外设的电子纸开发板",
+     "d": "这是一块基于 ESP32-S3 的 4.2 英寸电子纸开发板，可搭配三色、黑白或四色面板，并集成 Wi-Fi、蓝牙、LoRa、音频编解码器、温湿度传感、SD 卡和电池管理，适用于信息屏、气象站、Meshtastic 终端等低功耗项目。仓库固件仅用于出厂外设测试，并非完整应用固件。",
+     "hw": "NM-EPD-420、ESP32-S3、4.2 英寸电子纸面板、LoRa、音频编解码器、温湿度传感器、SD 卡、电池管理电路",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/RockBase-lab/NM-EPD-420",
+     "stars": 7,
+     "created": "2026-11-09"
+    },
+    {
+     "id": "20261209-nightcam",
+     "kind": "hw",
+     "t": "nightcam：基于ESP32 S3 N16R8的夜视眼镜项目",
+     "d": "利用ESP32 S3 N16R8和1.54英寸屏幕打造夜视眼镜，采用8MB Octal PSRAM和DMA技术实现流畅夜视流，需注意信号线兼容性。",
+     "hw": "ESP32 S3 N16R8",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/usercode-admin/nightcam",
+     "stars": 5,
+     "created": "2026-07-04"
+    },
+    {
+     "id": "20261209-esp32-cam-pocket-camera",
+     "kind": "hw",
+     "t": "ESP32-CAM-Pocket-Camera：便携式ESP32相机，实时预览，Wi-Fi分享",
+     "d": "打造便携式ESP32相机，集成ST7735 TFT显示屏，支持实时预览和微SD卡存储，可通过Wi-Fi手机查看、下载和删除照片。项目处于原型阶段，使用Arduino IDE和ESP32固件，界面语言为土耳其语。",
+     "hw": "AI-Thinker ESP32-CAM，ST7735 TFT，微SD卡",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/worldofmechatronicss/ESP32-CAM-Pocket-Camera",
+     "stars": 4,
+     "created": "2026-11-22"
+    },
+    {
+     "id": "20261209-mcode-bunny-passport",
+     "kind": "ai",
+     "t": "mcode-bunny-passport：便携式AI交互伴侣，为MCode·Bunny提供即时语音交互与直播功能",
+     "d": "MCode Bunny Passport 是一款基于FoloToy AI Passport的便携式硬件伴侣，专为MiniMax Code (MCode) · Bunny设计。它搭载ESP32-C3芯片，支持语音交互、直播等功能，但需要额外开发软件支持。",
+     "hw": "ESP32-C3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/hetaoBackend/mcode-bunny-passport",
+     "stars": 12,
+     "created": "2026-12-08"
+    },
+    {
+     "id": "20261209-gpu-duet",
+     "kind": "ai",
+     "t": "gpu-duet：本地LLM与TTS共享8GB显存，ESP32语音板服务端",
+     "d": "实现本地LLM与声音克隆TTS在8GB显卡上协同工作，为ESP32语音板提供离线服务端。优化显存使用，实现长回答连续播放，解决断音问题。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/korexil/gpu-duet",
+     "stars": 7,
+     "created": "2026-10-10"
+    },
+    {
+     "id": "20261209-project-aurora",
+     "kind": "ai",
+     "t": "project-aurora：打造可对话的家庭助手，集智能与隐私保护于一身",
+     "d": "项目Aurora构建了一个可对话的家庭助手系统，由一个中心脑（hub）和通过Aurora设备协议配对的设备组成。系统运行在ESP32开发板上，支持多种设备接入，并通过插件扩展功能。尽管系统功能强大，但需要一定的编程基础来开发插件。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kemkum53/project-aurora",
+     "stars": 7,
+     "created": "2026-11-25"
+    },
+    {
+     "id": "20261209-voice-device-firmware",
+     "kind": "ai",
+     "t": "voice-device-firmware：基于ESP32-S3的智能语音卫星设备",
+     "d": "将ESP32-S3与ReSpeaker XVF3800麦克风阵列结合，实现设备端唤醒词、远场拾音、流式TTS、AirPlay和OTA更新。支持与OpenEnsemble服务器连接，进行语音识别、语言模型和语音合成等操作，打造完全开源的智能家居语音助手。但需要一定的编程基础进行固件修改。",
+     "hw": "ESP32-S3，ReSpeaker XVF3800麦克风阵列",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/openensemble/voice-device-firmware",
+     "stars": 7,
+     "created": "2026-07-02"
+    },
+    {
+     "id": "20261209-forge-tta",
+     "kind": "ai",
+     "t": "forge-tta：为ESP32微控制器上的整型视觉模型实现前向测试时自适应",
+     "d": "本项目为ESP32微控制器上的整型视觉模型实现了前向测试时自适应，通过将批归一化折叠到卷积层中，并量化到int8，解决了传统方法在分布偏移下的性能下降问题。项目利用Pytorch框架，在CIFAR-10-C数据集上实现了+20.9的准确率提升，且在ESP32-S3上每进行一次自适应仅需8.3毫焦耳的功耗和21.9毫秒的时间。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Rehan000/forge-tta",
+     "stars": 7,
+     "created": "2026-08-15"
+    }
+   ]
   }
  ],
  "legacy": [
