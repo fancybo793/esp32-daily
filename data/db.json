@@ -4548,6 +4548,131 @@
      "created": "2026-08-15"
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "id": "20261210-operation-phantom32",
+     "kind": "hw",
+     "t": "Operation-Phantom32：把无线安全工具装进 ESP32",
+     "d": "Phantom32 是面向 ESP32 的无线安全研究固件，集成 Wi-Fi、蓝牙安全测试与诊断功能，可通过设备直接提供的网页仪表盘操作，并支持浏览器刷写。项目采用 IModule 模块架构，提供 DiagnosticsEngine、13 种开发板的持续集成矩阵及自动化测试。功能覆盖面广，但涉及无线攻击与测试，部署仅限自有或获书面授权的环境；使用前需阅读 LEGAL.md。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/MehaanM/Operation-Phantom32",
+     "stars": 100,
+     "created": "2026-11-14"
+    },
+    {
+     "id": "20261210-rf-scope-p4-c5",
+     "kind": "hw",
+     "t": "rf-scope-p4-c5：ESP32-P4触摸屏射频频谱仪，支持RTL-SDR和ESP32-C5扩展",
+     "d": "将Waveshare ESP32-P4触摸屏与Nooelec RTL-SDR结合，实现独立射频接收器，支持实时频谱、瀑布图、本地音频和信号解码。开发版支持多种调制方式，但需注意AI代理功能可能需要外部支持。",
+     "hw": "Waveshare ESP32-P4 LCD-5，Nooelec RTL-SDR，ESP32-C5 USB接收器",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/thefatmoop/rf-scope-p4-c5",
+     "stars": 61,
+     "created": "2026-12-06"
+    },
+    {
+     "id": "20261210-cyd-doom",
+     "kind": "hw",
+     "t": "CYD_DOOM：在ESP32上重现经典DOOM游戏体验",
+     "d": "该项目将经典游戏DOOM移植到ESP32-2432S028R开发板上，基于GBADoom/PrBoom引擎，实现320×240 SPI面板显示和触控操作。虽无PSRAM，但通过优化代码和资源管理，成功运行。需要注意的是，游戏数据需自行准备。",
+     "hw": "ESP32-2432S028R",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/okyanus-11/CYD_DOOM",
+     "stars": 6,
+     "created": "2026-11-05"
+    },
+    {
+     "id": "20261210-rv565",
+     "kind": "hw",
+     "t": "rv565：ESP32-S3与RP2350双核解码DMA视频播放库",
+     "d": "rv565库为ESP32-S3和RP2350提供独立帧的RGB565视频播放，支持双核解码和DMA管道，实现24FPS零丢帧播放，文件体积小，仅传输变更像素，大幅提升显示效率。",
+     "hw": "ESP32-S3、RP2350",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/elixpo/rv565",
+     "stars": 6,
+     "created": "2026-10-31"
+    },
+    {
+     "id": "20261210-claudio-ingeniero",
+     "kind": "hw",
+     "t": "claudio-ingeniero：为你的AI代理赋予生命",
+     "d": "基于ESP32-C3的桌面机器人，为你的AI代理（如Claude Code）提供动作、表情和声音反馈，支持西班牙语文档，但需注意兼容性问题。",
+     "hw": "ESP32-C3-Zero，PCA9685，SG90伺服电机，OLED显示屏，MAX98357A音频放大器",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/elbunkerhacker/claudio-ingeniero",
+     "stars": 4,
+     "created": "2026-11-06"
+    },
+    {
+     "id": "20261210-core",
+     "kind": "ai",
+     "t": "core：让原生 iPhone 自动化实现本地闭环控制",
+     "d": "Tapveo Core 通过本地视觉识别与实体 USB/BLE HID 输入，让未越狱的原生 iPhone 实现自动化闭环控制，并提供原生 MCP 服务器，可接入模型上下文协议工作流。项目宣称视觉处理耗时 6.8 毫秒、控制频率 71Hz，全程本地运行；门槛是需要 ESP32-S3 开发板，且不适用于必须运行在 iOS 系统调试栈内的自动化方案。",
+     "hw": "ESP32-S3 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/tapveo/core",
+     "stars": 7,
+     "created": "2026-11-23"
+    },
+    {
+     "id": "20261210-easyesp",
+     "kind": "ai",
+     "t": "easyesp：AI Agent ESP32开发利器，双轨并行，静态自检",
+     "d": "easyesp提供ESP32开发技能，支持ESP-IDF 5.3和Arduino双轨开发，涵盖ESP32/S3/C3全系列芯片。包含50份文档、423条实战清单，助你高效开发。但需注意，文档沉淀未上板实测。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/wdcjx/easyesp",
+     "stars": 6,
+     "created": "2026-11-06"
+    },
+    {
+     "id": "20261210-agent-eda-flow",
+     "kind": "ai",
+     "t": "agent-eda-flow：嘉立创EDA AI生态热身赛，全栈硬件工程引擎助力ESP32开发",
+     "d": "嘉立创EDA专业版(.eprj3)零依赖全栈硬件工程引擎，支持ESP32开发，提供17套叠层SI/PI、自动布局布线、物理签核等功能，六重EMC门禁，显微接触表与33工具MCP，助力AI Agent与嘉立创EDA专业版全流程硬件工程与验证。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/linxi27667/agent-eda-flow",
+     "stars": 6,
+     "created": "2026-12-05"
+    },
+    {
+     "id": "20261210-cyberviber",
+     "kind": "ai",
+     "t": "cyberviber：ESP32触摸显示屏上的会话管理器，轻松切换终端",
+     "d": "cyberviber是一款针对2.4英寸ESP32触摸显示屏的会话管理器，可查看所有运行的Claude Code会话，并可通过点击直接跳转到对应终端。它支持多种终端切换，如zellij、herdr、Tabby、Ghostty或Orca，操作便捷。然而，项目目前仅支持macOS系统，对于其他操作系统用户可能存在一定的限制。",
+     "hw": "ESP32-2432S024",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/d135-1r43/cyberviber",
+     "stars": 6,
+     "created": "2026-11-04"
+    },
+    {
+     "id": "20261210-pi-esp-jarvis",
+     "kind": "ai",
+     "t": "pi-esp-jarvis：打造你的语音助手，ESP32与Raspberry Pi 5联手",
+     "d": "使用Raspberry Pi 5和ESP32屏幕，构建个人语音助手。AI模型Llama 3.2 3B在本地运行，确保隐私。但需具备一定的编程基础。",
+     "hw": "Raspberry Pi 5, ESP32屏幕",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/nativebreed/pi-esp-jarvis",
+     "stars": 6,
+     "created": "2026-10-15"
+    }
+   ]
   }
  ],
  "legacy": [
