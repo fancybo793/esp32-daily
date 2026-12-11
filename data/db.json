@@ -4673,6 +4673,131 @@
      "created": "2026-10-15"
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "id": "20261211-ai-based-ev-charging-optimization",
+     "kind": "hw",
+     "t": "AI-Based-EV-Charging-Optimization：利用AI优化电动汽车充电，实现智能与可持续",
+     "d": "本项目整合太阳能光伏、电池储能、ESP32物联网监控、深度学习，打造智能电动汽车充电系统。通过MATLAB/Simulink模拟，实现充电优化，但需具备相关软件环境。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/yazhinisenguttuvan16-del/AI-Based-EV-Charging-Optimization",
+     "stars": 31,
+     "created": "2026-12-11"
+    },
+    {
+     "id": "20261211-ai-based-ev-charging-optimization-with-r",
+     "kind": "hw",
+     "t": "AI-Based-EV-Charging-Optimization-with-Renewable-Energy-Batt",
+     "d": "本项目开发了一套基于AI的电动汽车充电优化系统，通过整合太阳能、电池储能和ESP32物联网监测，实现智能能源管理，降低对电网的依赖，提高可再生能源利用率。系统需在MATLAB/Simulink环境下进行模拟，并使用ESP32硬件进行实际应用，对电池储能状态进行精细化管理，但需要具备一定的编程基础。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Uma1706/AI-Based-EV-Charging-Optimization-with-Renewable-Energy-Battery-Storage-",
+     "stars": 26,
+     "created": "2026-12-11"
+    },
+    {
+     "id": "20261211-smart-farming-iot-system",
+     "kind": "hw",
+     "t": "smart-farming-iot-system：智能农业物联网系统，实现精准农业与资源管理",
+     "d": "该系统通过无线传感器监测土壤湿度、养分、天气和牲畜，结合自动化灌溉、温室执行器和GPS引导机械，利用云端监控平台，实现精准农业、作物产量优化和资源管理。但系统对传感器稳定性和数据传输的实时性有一定要求。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/StoneRangerHoist/smart-farming-iot-system",
+     "stars": 26,
+     "created": "2026-12-10"
+    },
+    {
+     "id": "20261211-ev-battery-management-system-bms",
+     "kind": "hw",
+     "t": "EV-Battery-Management-System-BMS：基于ESP32的电动汽车电池管理系统设计",
+     "d": "本项目利用ESP32、MATLAB/Simulink及传感器保护机制，设计并模拟了电动汽车电池管理系统（BMS），实现电池电压、电流和温度的实时监控，确保电池安全运行。技术亮点在于结合了嵌入式系统和仿真软件，但需注意传感器精度对系统性能的影响。",
+     "hw": "ESP32微控制器、锂离子电池（18650）、电压传感器、ACS712电流传感器、LM35温度传感器、MOSFET、IR2104驱动器、LM2596降压转换器、",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Rakshaya0411/EV-Battery-Management-System-BMS",
+     "stars": 24,
+     "created": "2026-12-11"
+    },
+    {
+     "id": "20261211-ghostwatch",
+     "kind": "hw",
+     "t": "GhostWatch：三频段射频与GNSS反欺骗哨兵，为Flipper Zero与ESP32-C6 Ghost Boar",
+     "d": "GhostWatch项目为Flipper Zero与ESP32-C6 Ghost Board打造，融合6传感器GPS欺骗/干扰融合、Wi-Fi 6 CSI边界线、16通道2.4 GHz频谱、CC1101亚GHz监控等功能，实现射频指纹区域与音频盖革计数器追踪。但需注意，项目对GPS欺骗检测的准确性依赖于环境中的射频地标。",
+     "hw": "ESP32-C6 Ghost Board",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/anubisdarkwatch/GhostWatch",
+     "stars": 5,
+     "created": "2026-12-02"
+    },
+    {
+     "id": "20261211-orbit",
+     "kind": "ai",
+     "t": "Orbit：打造你的AI桌面伙伴",
+     "d": "Orbit是一款开源的AI桌面伴侣，利用旧安卓手机作为面部，Gemini Live作为语音，ESP32模块作为颈部转动，无需订阅，无需服务器，即使项目消失，Orbit也能继续工作。但需要额外购买70美元的转向模块。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/dinosaurmike/Orbit",
+     "stars": 23,
+     "created": "2026-10-30"
+    },
+    {
+     "id": "20261211-clara-code",
+     "kind": "ai",
+     "t": "clara-code：语音助手与ESP32的智能互动",
+     "d": "ESP32板上搭载的语音助手Clara，通过Claude Code虚拟机处理任务，实现语音交互查询。无需额外硬件，仅需Python环境，即可体验智能语音助手带来的便捷。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/cwe6279/clara-code",
+     "stars": 6,
+     "created": "2026-11-18"
+    },
+    {
+     "id": "20261211-alexo",
+     "kind": "ai",
+     "t": "alexo：基于ESP32-S3的离线语音助手",
+     "d": "该项目利用ESP32-S3打造了离线语音助手，支持“Okay Nabu”唤醒词、语音识别和语音合成，功能丰富。但需自行获取API key，且项目为教育性质，无官方保障。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/PeppeMinniti/alexo",
+     "stars": 6,
+     "created": "2026-07-03"
+    },
+    {
+     "id": "20261211-daijin",
+     "kind": "ai",
+     "t": "daijin：AI语音对话智能家居助手",
+     "d": "这款ESP32项目打造了一个AI语音对话智能家居助手，通过ESP32-S3和Mac结合云MQTT技术，实现语音控制家居和电脑。项目虽小，但功能强大，但需要一定的编程基础。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/nonasking/daijin",
+     "stars": 6,
+     "created": "2026-06-20"
+    },
+    {
+     "id": "20261211-tinyml-demo-esp32s31",
+     "kind": "ai",
+     "t": "tinyml-demo-esp32s31：ESP32-S31开发套件实现语音控制拍照及物体检测",
+     "d": "该应用演示了如何使用ESP32-S31开发套件实现语音控制拍照和物体检测功能。通过唤醒词和指令识别，设备能够自动拍照并在LCD上显示YOLO11n检测到的物体信息，无需云服务支持。项目支持ESP32-S31-Korvo-1和ESP-Mosaico两款开发套件，但ESP-Mosaico不支持音频输入。",
+     "hw": "ESP32-S31-Korvo-1/ESP-Mosaico",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ozanoner/tinyml-demo-esp32s31",
+     "stars": 6,
+     "created": "2026-07-21"
+    }
+   ]
   }
  ],
  "legacy": [
