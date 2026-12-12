@@ -4798,6 +4798,131 @@
      "created": "2026-07-21"
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "id": "20261212-daumblock",
+     "kind": "hw",
+     "t": "DaUmBlock：打造全屋加密DNS广告拦截器",
+     "d": "DaUmBlock项目利用ESP32开发板，无需Raspberry Pi和编程，即可轻松实现全屋广告拦截、加密DNS服务器和父母控制功能，兼容多种ESP32系列板子。",
+     "hw": "ESP32系列开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/celobytes/DaUmBlock",
+     "stars": 71,
+     "created": "2026-12-07"
+    },
+    {
+     "id": "20261212-fuck-visor",
+     "kind": "hw",
+     "t": "fuck-visor：免费开源5.8GHz模拟FPV解决方案",
+     "d": "本项目利用DJI Goggles 3内置的Sparrow2射频芯片，实现免费开源的5.8GHz模拟FPV视频接收，替代付费封闭的Visor Analog插件。目前为工作原型，尚未完成。虽已成功接收和解码全彩测试条，但尚未尝试真实FPV摄像头。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/mojavemesa-lgtm/fuck-visor",
+     "stars": 56,
+     "created": "2026-12-08"
+    },
+    {
+     "id": "20261212-esp32s3-n16r8-airprint",
+     "kind": "hw",
+     "t": "ESP32s3_N16R8-AirPrint：让 USB 打印机支持 AirPrint",
+     "d": "项目把传统 USB 打印机改造成支持 AirPrint 和 IPP 的无线打印机，重点面向 Canon LBP2900，也支持多种其他 USB 打印机。运行于 ESP32-S3 N16R8，提供现代化网页界面、13 种纸张尺寸、可保存至 NVS 的自定义打印机名称，以及从 GitHub 自动 OTA 更新；限制是需要兼容的 ESP32-S3 N16R8 开发板和 USB 打印机。",
+     "hw": "ESP32-S3 N16R8 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/marion001/ESP32s3_N16R8-AirPrint",
+     "stars": 11,
+     "created": "2026-12-10"
+    },
+    {
+     "id": "20261212-lilygo-siri-orb",
+     "kind": "hw",
+     "t": "lilygo-siri-orb：复刻iOS Siri动画效果",
+     "d": "本项目为LilyGO T-Display-S3-AMOLED板制作Siri风格动画球体，运行在ESP32-S3上，逐帧绘制24位颜色像素，无需网络或图形库。技术亮点包括本地处理和直接面板驱动。限制是仅支持特定硬件，需使用esptool烧录固件。",
+     "hw": "LilyGO T-Display-S3-AMOLED 1.75\" V1.0 / ESP32-S3R8",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/diegotl/lilygo-siri-orb",
+     "stars": 8,
+     "created": "2026-12-06"
+    },
+    {
+     "id": "20261212-flight-board-display",
+     "kind": "hw",
+     "t": "flight-board-display：全球机场航班信息，ESP32-C3打造便携屏",
+     "d": "ESP32-C3机场航班信息屏，实时显示全球机场航班信息，支持中英泰三语，可脱离电脑通过WiFi自取数据，无需复杂接线。",
+     "hw": "ESP32-C3，2.4寸ST7789彩屏，飞常准、AirLabs、aviationstack数据源",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Hacintosh-Lee/flight-board-display",
+     "stars": 6,
+     "created": "2026-11-17"
+    },
+    {
+     "id": "20261212-omninvent-open",
+     "kind": "ai",
+     "t": "omninvent-open：AI赋能硬件设计，从概念到成品",
+     "d": "Omninvent Open 是一款开源AI硬件设计平台，通过AI技术重新定义了工程流程。它提供九款智能设备的设计文件，一个用于编码智能代理的入门技能，以及首个端到端基准测试。无需团队和数月时间，只需描述设备需求，AI即可完成设计、选材、布线、建模和固件编写。入门级用户也可轻松上手。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/omninvent/omninvent-open",
+     "stars": 20,
+     "created": "2026-12-10"
+    },
+    {
+     "id": "20261212-mosen",
+     "kind": "ai",
+     "t": "mosen：打造跨平台AI伙伴工作系统",
+     "d": "Mosen是一款覆盖Web、桌面端、移动端及硬件电话终端的AI伙伴工作系统，支持本地与云端并行工作，提供免Root安卓终端、中立沙箱框架和跨端60fps表情引擎，但需具备一定的编程基础。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/basionwang-bot/mosen",
+     "stars": 9,
+     "created": "2026-12-04"
+    },
+    {
+     "id": "20261212-ternary-digit-recognizer",
+     "kind": "ai",
+     "t": "ternary-digit-recognizer：基于整数运算的手写数字识别，无需机器学习库",
+     "d": "该项目在ESP32-S3微控制器和FPGA上实现了手写数字识别，无需机器学习库，采用NumPy进行训练，网络模型仅使用整数权重，并在FPGA上实现了完整的处理流程，但FPGA处理速度较慢。",
+     "hw": "ESP32-S3开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/gttealainctorw/ternary-digit-recognizer",
+     "stars": 4,
+     "created": "2026-12-05"
+    },
+    {
+     "id": "20261212-pip-robot",
+     "kind": "ai",
+     "t": "pip-robot：打造你的智能家庭机器人",
+     "d": "Pip 是一款可构建、教学和拆卸的开放源代码家庭机器人。它拥有 Orange Pi 脑、ESP32 触摸屏界面、RP2040 电机和人工智能思维，支持 RoboOS 和板载编码代理。虽然硬件丰富，但软件和固件的学习曲线可能对初学者有一定挑战。",
+     "hw": "Orange Pi 脑, ESP32, RP2040 电机",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/cperos-xr/pip-robot",
+     "stars": 3,
+     "created": "2026-11-15"
+    },
+    {
+     "id": "20261212-aegis-rescue-robot",
+     "kind": "ai",
+     "t": "AEGIS-Rescue-Robot：自主救援，语音交互，YOLO识别",
+     "d": "AEGIS是一款自主搜索救援机器人，搭载ESP32和Gemma 4 E2B，能进行人脸识别和语音交互，在U RAM India 2026比赛中获奖。但受限于环境复杂性和电池续航，实际应用中需要进一步优化。",
+     "hw": "ESP32、Gemma 4 E2B",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/dot404tech/AEGIS-Rescue-Robot",
+     "stars": 2,
+     "created": "2026-11-22"
+    }
+   ]
   }
  ],
  "legacy": [
