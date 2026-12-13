@@ -4923,6 +4923,131 @@
      "created": "2026-11-22"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "id": "20261213-esphome-xiaomi-mesh",
+     "kind": "hw",
+     "t": "esphome-xiaomi-mesh：本地接入小米Mesh，蓝牙设备无缝桥接Home Assistant",
+     "d": "本地接入小米BLE Mesh 1.0/2.0、MiBeacon及多品牌蓝牙设备至Home Assistant，无需网关，支持扫码取密、就近分房、多节点协同，实现开关重置自愈。项目为源码公开，仅限个人非商用原样自用。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/elvin-li/esphome-xiaomi-mesh",
+     "stars": 56,
+     "created": "2026-11-30"
+    },
+    {
+     "id": "20261213-alpstuga-esphome",
+     "kind": "hw",
+     "t": "alpstuga-esphome：修正 IKEA ALPSTUGA 温度偏差，Wi-Fi 获取所有数据",
+     "d": "本项目通过 ESPHome 和 XIAO ESP32-C3 开发板，解决了 IKEA ALPSTUGA 空气质量传感器的温度偏差问题，并实现了通过 Wi-Fi 获取所有数据的功能。项目过程中，由于操作失误导致一台 IKEA ALPSTUGA 被损坏。",
+     "hw": "XIAO ESP32-C3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/tuct/alpstuga-esphome",
+     "stars": 29,
+     "created": "2026-12-12"
+    },
+    {
+     "id": "20261213-esp-lyric-speaker",
+     "kind": "hw",
+     "t": "esp-lyric-speaker：双板蓝牙音响，歌词同步，旋转唱片式显示屏",
+     "d": "这款ESP32蓝牙音响采用双板设计，支持歌词同步和旋转唱片式显示屏。无需手机应用或SD卡，操作简便。但需注意，安装时需分别对音频和显示板进行固件更新，且不支持保留原有设置。",
+     "hw": "ESP32 WROOM、ESP32-C3 Super Mini、GC9A01、ST7789、HW-040、WeAct I2S Speaker Module V1",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/huyvector/esp-lyric-speaker",
+     "stars": 6,
+     "created": "2026-11-24"
+    },
+    {
+     "id": "20261213-robot-mobile-amr",
+     "kind": "hw",
+     "t": "Robot-Mobile-AMR：基于ESP32构建自主移动机器人，应用LiDAR与ROS2实现室内导航",
+     "d": "本项目利用ESP32-S3和MINI PC构建自主移动机器人，采用LiDAR 2D进行环境感知，并通过ROS 2 Humble实现地图构建与路径规划。项目在硬件兼容性和软件集成方面面临挑战，如需调整PWM/PI参数和驱动配置。",
+     "hw": "ESP32-S3、MINI PC、LiDAR 2D",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/phamthien674/Robot-Mobile-AMR",
+     "stars": 5,
+     "created": "2026-12-13"
+    },
+    {
+     "id": "20261213-glimdock-mosaico",
+     "kind": "hw",
+     "t": "glimdock-mosaico：全功能ESP32 OLED显示屏壳",
+     "d": "Glimdock for ESP-Mosaico是一款为ESP32-S31 AMOLED板设计的全屏壳，集成了家庭实验室仪表盘、智能家居显示、AI助手、摄像头、文件浏览器、USB摄像头等功能，支持ESP-IDF和LVGL，但需要一定的编程基础。",
+     "hw": "ESP32-S31 AMOLED板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/gkostadinov/glimdock-mosaico",
+     "stars": 4,
+     "created": "2026-11-25"
+    },
+    {
+     "id": "20261213-tinypawn",
+     "kind": "ai",
+     "t": "tinypawn：2美元Wi-Fi芯片上的无搜索国际象棋引擎",
+     "d": "tinypawn项目在2美元的ESP8266和ESP32-S3芯片上实现了无搜索的国际象棋引擎。该引擎仅通过一次前向传递即可完成每一步棋的计算，无需搜索和开局库，其性能在Lichess上约为1730分。尽管硬件资源有限，但tinypawn通过创新的Transformer架构和量化技术，展示了嵌入式系统在人工智能领域的潜力。",
+     "hw": "ESP8266、ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Xtardy/tinypawn",
+     "stars": 10,
+     "created": "2026-12-12"
+    },
+    {
+     "id": "20261213-tinyml-bench",
+     "kind": "ai",
+     "t": "tinyml-bench：量化模型性能对比",
+     "d": "tinyml-bench 是一个可重现的 TinyML 基准工具，训练自编码器并转换为 float32、int8 PTQ 和 QAT，比较模型大小、延迟、RAM 和准确率。亮点包括命令可重新运行和生成比较表。限制是依赖合成数据集，可能不适用于所有真实场景。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Ziarmex/tinyml-bench",
+     "stars": 6,
+     "created": "2026-10-27"
+    },
+    {
+     "id": "20261213-aiot-motion-detection-tinyml-mpu6050",
+     "kind": "ai",
+     "t": "AIoT-Motion-Detection-Tinyml-Mpu6050：基于TinyML的边缘AI运动状态检测",
+     "d": "本项目构建了一个AIoT运动状态检测管道，通过ESP32和MPU6050传感器模拟，利用TinyML模型在边缘进行运动状态分类，并通过MQTT和Node-RED实现实时数据传输和ThingsBoard可视化，但需要模拟环境而非真实硬件。",
+     "hw": "ESP32开发板，MPU6050模块",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/mohsen-norouzi237/AIoT-Motion-Detection-Tinyml-Mpu6050",
+     "stars": 6,
+     "created": "2026-08-24"
+    },
+    {
+     "id": "20261213-esp32-iphone-agent",
+     "kind": "ai",
+     "t": "esp32-iphone-agent：ESP32-S3驱动，实现iPhone自动化控制，结合AirPlay、云视觉模型与",
+     "d": "ESP32-S3驱动iPhone自动化，支持AirPlay屏幕捕获、云视觉模型识别和USB HID控制。通过Web和iOS仪表盘管理，实现目标驱动动作循环，包括进度跟踪、自适应重规划与结果验证。但需Mac进行开发与烧录，视频解码不在ESP32上执行。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/InfronAI/esp32-iphone-agent",
+     "stars": 6,
+     "created": "2026-10-24"
+    },
+    {
+     "id": "20261213-baby-smart-monitoring-system-based-on-es",
+     "kind": "ai",
+     "t": "Baby-Smart-Monitoring-System-Based-on-ESP32-S3：融合多模态检测，智能婴儿监",
+     "d": "本项目基于ESP32-S3开发板，融合毫米波雷达、DHT11温湿度传感器、麦克风和K230视觉AI，实现婴儿哭声、体弱、跌倒、攀爬、发热和尿湿等多模态检测。通过移动端网页仪表盘实时展示数据、视频和警报信息，并通过I2S扬声器播放WAV警报音。",
+     "hw": "ESP32-S3开发板、毫米波雷达、DHT11、麦克风、K230视觉AI模块",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/luwe297/Baby-Smart-Monitoring-System-Based-on-ESP32-S3",
+     "stars": 6,
+     "created": "2026-07-08"
+    }
+   ]
   }
  ],
  "legacy": [
