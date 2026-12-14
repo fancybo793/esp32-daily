@@ -5048,6 +5048,131 @@
      "created": "2026-07-08"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "id": "20261214-esphome-samsung-rf-fridge",
+     "kind": "hw",
+     "t": "esphome-samsung-rf-fridge：本地控制三星RF冰箱，无需云端",
+     "d": "ESPHome组件通过ESP32在显示总线上控制三星RF法式门冰箱，暴露温度、设定点、制冰机和门状态到Home Assistant。技术亮点是ESP32作为虚拟显示，读取主板显示并按键控制，门可保持关闭。真实限制：需打开冰箱后盖，涉及高压电，必须拔掉电源，需电气能力；可能无效保修；接线错误可能损坏设备；冰箱必须保持冷却；项目无担保，风险自负。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/daweizhangau/esphome-samsung-rf-fridge",
+     "stars": 7,
+     "created": "2026-12-06"
+    },
+    {
+     "id": "20261214-imu-sensor-nodes",
+     "kind": "hw",
+     "t": "imu-sensor-nodes：让惯性数据走无线与 CAN",
+     "d": "这是两套围绕 ICM-20948 惯性测量传感器的固件实验：ESP32 通过 ESP-NOW 无线传输带时间戳的运动数据，STM32G431 则为 CAN 台架发送原始运动样本。指南记录了树莓派与 ESP32 的双向 CAN 测试，消息收发成功；限制是验证仅覆盖所述台架配置，不能据此推断其他设备或场景也能正常通信。",
+     "hw": "ESP32 开发板、STM32G431、ICM-20948 模块、树莓派",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/alisaadatpour2003-cmd/imu-sensor-nodes",
+     "stars": 4,
+     "created": "2026-12-09"
+    },
+    {
+     "id": "20261214-vertex-line-following-design",
+     "kind": "hw",
+     "t": "vertex-line-following-design：基于ESP32的3D机器人模拟与Arduino代码测试平台",
+     "d": "本仓库提供了一个基于ESP32的3D机器人模拟器，用户可以在浏览器中探索和测试Arduino代码，无需安装任何软件。它支持3D可视化、GPIO映射、传感器活动模拟等功能，但模拟器对ESP32的硬件配置有限。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/darkgrecher/vertex-line-following-design",
+     "stars": 3,
+     "created": "2026-11-15"
+    },
+    {
+     "id": "20261214-crab-robot",
+     "kind": "hw",
+     "t": "crab-robot：手机操控，情绪眼，超声波导航的3D打印螃蟹机器人",
+     "d": "3D打印螃蟹机器人，搭载8个伺服电机，可通过手机控制移动，实现自动避障，拥有情绪眼和RGB灯。项目虽有趣，但需要一定的编程基础来定制机器人行为。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/triluongmh-byte/crab-robot",
+     "stars": 3,
+     "created": "2026-11-06"
+    },
+    {
+     "id": "20261214-design-os-robotics",
+     "kind": "hw",
+     "t": "design-os-robotics：提供ESP32-S3语音机器人开发工具包",
+     "d": "为ESP32-S3语音机器人提供Mochi-21面部动画、60fps弹簧求解器和健康探测工具，支持3D打印外壳，兼容Xiaozhi ESP32-S3开发板，无需额外硬件。",
+     "hw": "ESP32-S3开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/jangtrinh/design-os-robotics",
+     "stars": 3,
+     "created": "2026-11-02"
+    },
+    {
+     "id": "20261214-dcent-os",
+     "kind": "ai",
+     "t": "dcent-os：基于Rust的自动调优，支持Stratum V1/V2，本地Web界面",
+     "d": "DCENT OS替换了原厂固件，通过本地遥测自动调整挖矿芯片，提升效率同时降低噪音。支持Windows 10和11系统，无需云账户即可本地监控挖矿状态。芯片级自动调优，内置MCP服务器，实现本地AI监控和控制。但需注意，可能需要一定的技术基础来安装和配置。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Mut9u/dcent-os",
+     "stars": 110,
+     "created": "2026-12-09"
+    },
+    {
+     "id": "20261214-orbitscan-studio",
+     "kind": "ai",
+     "t": "orbitscan-studio：开源单iPhone毫米级3D扫描仪，支持CAD与AI连接",
+     "d": "OrbitScan Studio项目是一款开源的单iPhone毫米级3D扫描仪，它集成了CAD验证的自动校准硬件，并提供了通用的网格到CAD的转换工具以及多源AI/CAD连接器。项目目前处于开发中，虽然硬件部分还未经过物理测试，但软件和设计已经相当成熟，用户可以通过打印免费的手动测试单元或原型机来体验其功能，无需依赖云端服务。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/hone1er/orbitscan-studio",
+     "stars": 15,
+     "created": "2026-12-14"
+    },
+    {
+     "id": "20261214-aixiaozhifnk0104",
+     "kind": "ai",
+     "t": "aiXiaozhiFNK0104：基于开源项目的智能语音助手固件",
+     "d": "为Freenove ES3C40P和ES3C28P ESP32-S3触摸屏板提供开源xiaozhi-esp32项目的固件，支持语音助手、多语言界面、丰富功能，但需具备一定编程基础自行编译。",
+     "hw": "Freenove ES3C40P/ES3C28P (ESP32-S3)",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ZerGint/aiXiaozhiFNK0104",
+     "stars": 8,
+     "created": "2026-12-03"
+    },
+    {
+     "id": "20261214-presence-aware-hibernate-bot",
+     "kind": "ai",
+     "t": "presence-aware-hibernate-bot：离座控屏免唤醒对话",
+     "d": "ESP32-S3桌面机器人实现离座自动控屏和自然免唤醒对话，集成本地Whisper语音识别、神经声纹、眼神注视和视觉大模型，使用PSRAM抗抖动音频和实时取景。需PC端Python支持，依赖CUDA加速，配置门槛较高。",
+     "hw": "ESP32-S3-N16R8 (16MB flash + 8MB PSRAM) · OV3660 · INMP441 · MAX98357A · 1.54\" S",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/SuperLM-Yuan/presence-aware-hibernate-bot",
+     "stars": 2,
+     "created": "2026-11-30"
+    },
+    {
+     "id": "20261214-decky-agent",
+     "kind": "ai",
+     "t": "DECKY-Agent：跨平台桌面应用，为ESP32触摸板提供传感器、媒体、天气和加密货币信息",
+     "d": "DECKY-Agent是一款适用于Windows、Linux和macOS的桌面应用程序，它能够读取电脑的传感器、媒体会话、天气和加密货币价格，并通过局域网WebSocket将信息传输到ESP32触摸板。该应用无需云服务或账户，支持多种ESP32触摸板型号，如Guition的JC1060P470C、JC4827W543、JC3248W535和ESP32-4848S040等，但需要确保所有触摸板固件版本一致。需要注意的是，该应用目前不支持跨",
+     "hw": "ESP32-P4, ESP32-C6, JC1060P470C, JC4827W543, JC3248W535, ESP32-4848S040",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/crazyramirez/DECKY-Agent",
+     "stars": 2,
+     "created": "2026-11-12"
+    }
+   ]
   }
  ],
  "legacy": [
