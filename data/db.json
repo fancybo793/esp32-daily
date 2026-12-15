@@ -5173,6 +5173,131 @@
      "created": "2026-11-12"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "id": "20261216-espressif-esptool",
+     "kind": "hw",
+     "t": "espressif-esptool：官方命令行工具，轻松管理ESP32固件",
+     "d": "Espressif Esptool是Espressif Systems官方推出的命令行工具，支持ESP32和ESP8266的固件烧录、串口引导加载程序访问、芯片配置和内存操作。它适用于Windows 10/11系统，通过USB连接，无需额外驱动，即可轻松管理ESP32芯片。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/bluestonepatch98/espressif-esptool",
+     "stars": 84,
+     "created": "2026-12-13"
+    },
+    {
+     "id": "20261216-open-my-nac",
+     "kind": "hw",
+     "t": "open-my-nac：用10欧元的ESP32-S3解锁PSA/Stellantis NAC车载主机",
+     "d": "仅需10欧元的ESP32-S3开发板，即可轻松解锁PSA/Stellantis NAC车载主机，无需焊接，无需命令行，内置浏览器终端，适用于所有NAC硬件系列。",
+     "hw": "ESP32-S3开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/ludwig-v/open-my-nac",
+     "stars": 72,
+     "created": "2026-12-09"
+    },
+    {
+     "id": "20261216-niroaicam",
+     "kind": "hw",
+     "t": "NiroAICam：基于ESP32的AI摄像头项目",
+     "d": "Naizagai Lab推出的Niro AI camera项目，利用ESP32 S3 N16R8强大的处理能力和OV5640摄像头，实现AI功能，但需注意项目仅供学习和参考，作者不承担任何责任。",
+     "hw": "ESP32 S3 N16R8、ST7789 1.47\" TFT SPI显示屏、OV5640摄像头",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Nurazkhan/NiroAICam",
+     "stars": 7,
+     "created": "2026-12-14"
+    },
+    {
+     "id": "20261216-oled-cat-display-with-date-and-time",
+     "kind": "hw",
+     "t": "oled-cat-display-with-date-and-time-：ESP32上显示日期时间的64x64 scuu",
+     "d": "该项目在ESP32上实现了一个64x64分辨率的scuuba猫图案，并显示日期和时间。使用C++编程，支持多个时区设置，但需手动在Arduino文件中添加位图。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Irhairshad/oled-cat-display-with-date-and-time-",
+     "stars": 7,
+     "created": "2026-12-10"
+    },
+    {
+     "id": "20261216-aipoweredcropintelligencerover",
+     "kind": "hw",
+     "t": "AIPoweredCropIntelligenceRover：农业智能巡检机器人，AI赋能作物病害诊断与气候监测",
+     "d": "该平台集成了计算机视觉和气候智能，可自动诊断作物叶片病害、进行双层冠层定位、亚像素损伤量化，并通过物联网机器人进行遥测。技术亮点包括深度学习和计算机视觉算法，但可能面临对复杂环境适应性的挑战。",
+     "hw": "ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/MohammadFayasKhan/AIPoweredCropIntelligenceRover",
+     "stars": 5,
+     "created": "2026-09-06"
+    },
+    {
+     "id": "20261216-sdc2-ai-starter",
+     "kind": "ai",
+     "t": "sdc2-ai-starter：AI赋能桌面时钟，ESP32-C2打造个性化显示",
+     "d": "为SDC2时钟开发AI应用，提供ESP32-C2示例和Windows OTA工具，无需PC服务器即可安装。支持特定ESP32-C2型号，公开示例仅供参考。",
+     "hw": "ESP32-C2",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/hojin7958/sdc2-ai-starter",
+     "stars": 8,
+     "created": "2026-12-15"
+    },
+    {
+     "id": "20261216-rgnlabs-boilerplate-esp32-s3-voice-assis",
+     "kind": "ai",
+     "t": "rgnlabs-boilerplate-esp32-s3-voice-assistant：打造轻量级ESP32-S3语音",
+     "d": "提供基于ESP32-S3的语音控制硬件搭建模板，支持ESPHome和Home Assistant，无需复杂框架，适合DIY爱好者，但可能需要一定的编程基础。",
+     "hw": "ESP32-S3微控制器",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/rgnyldz/rgnlabs-boilerplate-esp32-s3-voice-assistant",
+     "stars": 5,
+     "created": "2026-08-11"
+    },
+    {
+     "id": "20261216-inflectsanotts-cpp",
+     "kind": "ai",
+     "t": "InflectSanoTTS.cpp：ESP32上运行的低内存TTS解决方案",
+     "d": "将Inflect Nano和Sano TTS移植至GGML，为ESP32提供低内存环境下的设备端TTS功能，支持多种TTS模型，包括低内存ESP32-S3路径，适用于资源受限的机器学习应用。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/remixer-dec/InflectSanoTTS.cpp",
+     "stars": 5,
+     "created": "2026-06-19"
+    },
+    {
+     "id": "20261216-itantra",
+     "kind": "ai",
+     "t": "itantra：离线多语言语音转文字对讲机",
+     "d": "iTantra项目实现离线语音转文字功能，支持10种印度语言，通过VarnaCode压缩技术，每句话仅45字节，支持Wi-Fi、蓝牙、LoRa或模拟无线电传输，远端语音合成，无需网络。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/satyam-mishra-dev/itantra",
+     "stars": 5,
+     "created": "2026-08-30"
+    },
+    {
+     "id": "20261216-llm-lamp",
+     "kind": "ai",
+     "t": "LLM-LAMP：AI陪伴台灯，多模态交互体验",
+     "d": "LLM-LAMP是一款基于ESP32-S3-CAM的AI陪伴台灯，集成了语音交互、手势识别、情绪驱动灯效等功能，通过Sherpa-ONNX ASR、MOSS-TTS和MediaPipe Hands等技术实现多模态交互体验。虽然功能丰富，但可能受限于硬件性能和开发难度。",
+     "hw": "ESP32-S3-CAM v1.3，Sherpa-ONNX ASR，MOSS-TTS，MediaPipe Hands",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/lisiheng142857-spec/LLM-LAMP",
+     "stars": 5,
+     "created": "2026-08-09"
+    }
+   ]
   }
  ],
  "legacy": [
