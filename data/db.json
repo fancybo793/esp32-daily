@@ -5298,6 +5298,131 @@
      "created": "2026-08-09"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "id": "20261217-freeeuicc-hw",
+     "kind": "hw",
+     "t": "freeEUICC-HW：将ESP32变身测试eUICC",
+     "d": "本项目将ESP32-S3或ESP32-C6转换为测试eUICC，支持ISO 7816-3标准，具备远程SIM配置功能，但需注意仅测试环境接受该卡。",
+     "hw": "ESP32-S3/ESP32-C6",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/cyyself/freeEUICC-HW",
+     "stars": 252,
+     "created": "2026-11-29"
+    },
+    {
+     "id": "20261217-trn",
+     "kind": "hw",
+     "t": "Trn：将安卓手机变身家庭蜂窝网关",
+     "d": "将持有SIM卡的安卓手机变为家庭蜂窝网关，实现双向通话、CallKit UI、双SIM控制，并通过本地Wi-Fi/UDP将短信转发至iPhone，支持BLE唤醒、Root音频注入，可选ESP32 HFP桥接。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/UserJoo9/Trn",
+     "stars": 76,
+     "created": "2026-11-24"
+    },
+    {
+     "id": "20261217-opengate",
+     "kind": "hw",
+     "t": "OpenGate：赋予硬件新生",
+     "d": "OpenGate项目通过ESP32-S3连接设备至本地网络，实现硬件设备的二次利用。无需更换设备原固件，即可通过浏览器进行固件更新，简化了硬件升级过程，为硬件爱好者提供便捷的解决方案。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Utzel-Butzel/OpenGate",
+     "stars": 74,
+     "created": "2026-12-10"
+    },
+    {
+     "id": "20261217-esp-net-tools",
+     "kind": "hw",
+     "t": "esp-net-tools：为ESP32打造便携式网络诊断工具",
+     "d": "为ESP32-2432S028 Cheap Yellow Display定制，集成了Wi-Fi扫描、DNS查询、Ping测试等功能，无需额外无线连接，方便快捷地进行网络诊断。",
+     "hw": "ESP32-2432S028 CYD",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/cerbsys/esp-net-tools",
+     "stars": 5,
+     "created": "2026-11-03"
+    },
+    {
+     "id": "20261217-esp-cam",
+     "kind": "hw",
+     "t": "ESP-CAM：本地化安全监控固件，无需云端支持",
+     "d": "为AI-Thinker ESP32-CAM打造，提供实时预览、RTSP流媒体、快照、AVI录制和运动检测等功能，无需依赖云端服务，所有功能均在设备本地完成。",
+     "hw": "AI-Thinker ESP32-CAM",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/charithmadhuranga/ESP-CAM",
+     "stars": 4,
+     "created": "2026-11-18"
+    },
+    {
+     "id": "20261217-jarvis-arc",
+     "kind": "ai",
+     "t": "jarvis-arc：ESP32-S3语音助手与USB固件研究",
+     "d": "本仓库包含ESP32-S3语音助手固件、Windows PowerShell辅助工具、Hyprland/Sway Wayland计算机使用MCP及原生C输入守护进程，同时涉及OpenAI Skydive协议研究和WebRTC工具。作为参考代码和协议研究，非即插即用安装包，需具备一定的编程基础。",
+     "hw": "ESP32-S3开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/TKasperczyk/jarvis-arc",
+     "stars": 85,
+     "created": "2026-12-16"
+    },
+    {
+     "id": "20261217-eighthday-ai-companion",
+     "kind": "ai",
+     "t": "eighthday-ai-companion：集成AI与教育功能的桌面伴侣",
+     "d": "星期八EighthDay是一款基于ESP32开发的开源AI桌面伙伴，集AI对话、汉字学习、灵感盲盒等功能于一身，适合儿童学习与日常使用，但需注意其硬件限制。",
+     "hw": "微雪Waveshare ESP32-S3-Touch-AMOLED-2.16",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/happydamon/eighthday-ai-companion",
+     "stars": 13,
+     "created": "2026-12-12"
+    },
+    {
+     "id": "20261217-mochi",
+     "kind": "ai",
+     "t": "Mochi：开源桌面AI陪伴机器人，ESP32-S3驱动，灵动大眼，语音互动",
+     "d": "Mochi是一款开源的桌面AI陪伴机器人，采用ESP32-S3作为核心，拥有2.4寸动画大眼，支持实时中文语音互动，具备多模态触觉与姿态感知。其2层模块化底板设计，新手友好，适合DIY爱好者。",
+     "hw": "ESP32-S3, 2.4寸动画大眼, INMP441麦克风, MAX98357功放, TTP223电容触摸, MPU6050六轴IMU, MG90S舵机",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/caititty/Mochi",
+     "stars": 3,
+     "created": "2026-12-03"
+    },
+    {
+     "id": "20261217-simurgh",
+     "kind": "ai",
+     "t": "Simurgh：ESP32-S3 上的语音伴侣：一只会聆听、思考",
+     "d": "ESP32-S3 上的语音伴侣：一只会聆听、思考和回应的剪纸凤凰，搭载 I2S 音频和 DeepSeek AI。（2026-12-16 · C · 3★，文案为自动翻译，细节以原仓库为准）",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/dariushkashiri0/Simurgh",
+     "stars": 3,
+     "created": "2026-12-16"
+    },
+    {
+     "id": "20261217-esp32gemini",
+     "kind": "ai",
+     "t": "esp32gemini：ESP32双摄像头模块，拓展视觉应用边界",
+     "d": "ESP32 CAMERA GEMINI是一款集成了双摄像头的ESP32开发模块，支持高清视频拍摄和图像处理。它为开发者提供了丰富的视觉应用可能性，但需要一定的图像处理能力。",
+     "hw": "ESP32 CAMERA GEMINI",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/dvuu3333-dotcom/esp32gemini",
+     "stars": 1,
+     "created": "2026-11-30"
+    }
+   ]
   }
  ],
  "legacy": [
