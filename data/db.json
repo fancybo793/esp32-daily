@@ -5423,6 +5423,131 @@
      "created": "2026-11-30"
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "id": "20261218-corel-particleshop",
+     "kind": "hw",
+     "t": "corel-particleshop：为Windows平台带来粒子效果绘制插件",
+     "d": "Corel ParticleShop是一款专为Windows 10/11设计的粒子效果绘制插件，支持在PaintShop Pro和Photoshop等应用程序中为图层添加毛发、烟雾和光效等粒子效果。它新增了光迹粒子类别，包含12种预设，但需要注意的是，插件在应用烟雾笔刷时曾出现崩溃问题。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/noahrojas/corel-particleshop",
+     "stars": 140,
+     "created": "2026-12-15"
+    },
+    {
+     "id": "20261218-figos",
+     "kind": "hw",
+     "t": "figOS：开源系统赋予ESP32-S3圆形触控新体验",
+     "d": "figOS是一款为ESP32-S3圆形触控设备设计的开源操作系统，支持模拟器和电脑链接。它提供时钟面、应用启动器、通知、快捷设置等功能，界面风格遵循Wear OS和Material 3。虽然功能丰富，但需要一定的编程基础来开发应用。",
+     "hw": "ESP32-S3",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/lcoutodemos/figOS",
+     "stars": 98,
+     "created": "2026-12-15"
+    },
+    {
+     "id": "20261218-musedive-iphone",
+     "kind": "hw",
+     "t": "musedive-iphone：通过ESP32蓝牙HID板，用Muse控制iPhone",
+     "d": "MuseDive for iPhone项目通过ESP32蓝牙HID板，实现Muse设备控制iPhone的功能。无需越狱，支持屏幕共享和多种操作，如打开应用、点击、滑动和输入文字。项目测试了在iOS 27.2.1系统上的iPhone 14，但受限于手机布局、权限和语言设置。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/notef-neighbor/musedive-iphone",
+     "stars": 94,
+     "created": "2026-12-16"
+    },
+    {
+     "id": "20261218-nomodem",
+     "kind": "hw",
+     "t": "NoModem：5美元ESP32-S3实现软件定义LTE手机",
+     "d": "无需模芯片和SIM卡，ESP32-S3通过软件定义LTE技术，实现真正的移动网络和数据传输，仅需ESP32-S3和SoftSIM，无需额外硬件。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/jonathanmuller/NoModem",
+     "stars": 85,
+     "created": "2026-12-17"
+    },
+    {
+     "id": "20261218-turreteddifferentialswerve",
+     "kind": "hw",
+     "t": "TurretedDifferentialSwerve：全3D打印，NEMA 17步进电机驱动，成本低于200美元的差速转",
+     "d": "本项目打造了一款全3D打印的差速转向机器人，配备炮塔，由NEMA 17步进电机驱动。机械部分成本约110至150美元，远低于商业FRC转向模块。尽管成本较低，但3D打印和组装过程较为复杂，需要一定的耐心和技巧。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ethangao907/TurretedDifferentialSwerve",
+     "stars": 6,
+     "created": "2026-12-13"
+    },
+    {
+     "id": "20261218-apple-hid-agent",
+     "kind": "ai",
+     "t": "apple-hid-agent：零解锁iPhone/iPad，实现AirPlay与Gemini Live",
+     "d": "专为未越狱的iPhone和iPad设计的硬件AI代理，支持AirPlay、Gemini Live、MCP/Web KVM，使用一块ESP32-S3芯片，实现5指触摸和UTF-16LE Unicode编码，可选经典蓝牙HFP通话功能，但需注意目前不支持本地OCR识别。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/chenshaorong0118/apple-hid-agent",
+     "stars": 40,
+     "created": "2026-12-10"
+    },
+    {
+     "id": "20261218-koyori-tts-nano",
+     "kind": "ai",
+     "t": "Koyori-TTS-Nano：轻量ESP32日本语音声合成引擎",
+     "d": "基于ESP32-S3等微控制器，无需网络连接即可合成日语语音，支持浏览器试听，轻量级且易于集成。",
+     "hw": "ESP32-S3",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/yossy79/Koyori-TTS-Nano",
+     "stars": 7,
+     "created": "2026-12-17"
+    },
+    {
+     "id": "20261218-tinyml-smart-plant-guardian",
+     "kind": "ai",
+     "t": "tinyml-smart-plant-guardian：利用ESP32构建智能植物守护者，监测植物状态并触发相应动作",
+     "d": "本项目基于ESP32开发板，结合传感器数据和机器学习技术，实现植物生长状态的智能监测与决策支持。它融合了嵌入式系统、机器学习、物联网和边缘人工智能等概念，旨在打造一个低成本、高效的智能植物监护系统。然而，如何准确获取植物生长环境的实时数据，以及如何优化机器学习模型的性能，仍是一个挑战。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/harshittripathi-dev/tinyml-smart-plant-guardian",
+     "stars": 5,
+     "created": "2026-09-12"
+    },
+    {
+     "id": "20261218-sparrow-decider",
+     "kind": "ai",
+     "t": "sparrow-decider：ESP32-S3上实现微秒级决策",
+     "d": "Sparrow Decider项目提供小型决策模型，可在ESP32-S3上实现每秒9.3微秒的决策速度，无需GPU、网络或模型服务器。项目为非官方社区项目，需Python环境安装。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/sparrow-decider/sparrow-decider",
+     "stars": 5,
+     "created": "2026-10-22"
+    },
+    {
+     "id": "20261218-neodeck",
+     "kind": "ai",
+     "t": "NeoDeck：全功能SSH客户端，ESP32-S3开发板上的智能终端体验",
+     "d": "NeoDeck为LilyGo T-Deck Plus（ESP32-S3）提供全功能SSH客户端固件，支持Matrix UI、真实终端、设备端AI助手和浏览器Web闪存。功能丰富，但需注意其依赖特定硬件和浏览器环境。",
+     "hw": "LilyGo T-Deck Plus（ESP32-S3）",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/justynroberts/NeoDeck",
+     "stars": 5,
+     "created": "2026-06-27"
+    }
+   ]
   }
  ],
  "legacy": [
