@@ -5548,6 +5548,131 @@
      "created": "2026-06-27"
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "id": "20261219-musedive-android",
+     "kind": "hw",
+     "t": "musedive-android：适用于Android的MuseDive — 与M",
+     "d": "适用于Android的MuseDive — 与Muse对话，让它通过辅助功能操作您的Android手机。无需ESP32。（2026-12-17 · Kotlin · 117★，文案为自动翻译，细节以原仓库为准）",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/notef-neighbor/musedive-android",
+     "stars": 117,
+     "created": "2026-12-17"
+    },
+    {
+     "id": "20261219-project-horus",
+     "kind": "hw",
+     "t": "Project-HORUS：打造智能家居语音卫星",
+     "d": "Project-HORUS是一个基于ESP32-S3和XMOS XU316音频前端的智能家居语音卫星，具备双麦克风、硬件静音、毫米波雷达、CO2、VOC、温度、湿度和光照传感器等功能。虽然功能强大，但需要一定的编程基础来配置和使用。",
+     "hw": "ESP32-S3 + XMOS XU316",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Lemaro2211/Project-HORUS",
+     "stars": 7,
+     "created": "2026-12-06"
+    },
+    {
+     "id": "20261219-touch8",
+     "kind": "hw",
+     "t": "touch8：ESP32-P4驱动A1706触控条，实现USB显示与多点触控",
+     "d": "本仓库利用ESP32-P4芯片驱动A1706触控条，将其转换为USB显示设备，支持多点触控输入。项目采用AI原理验证，目前因成本考虑计划移植至更经济的AC7925BE芯片。",
+     "hw": "WT9932P4X-TINY/WT9932P4-TINY开发板，A1706触控条模组",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/awalol/touch8",
+     "stars": 6,
+     "created": "2026-11-27"
+    },
+    {
+     "id": "20261219-nm-rf-hat",
+     "kind": "hw",
+     "t": "NM-RF-HAT：NM-RF-HAT 是一款适用于 ESP32-2",
+     "d": "NM-RF-HAT 是一款适用于 ESP32-2432S028（廉价黄色显示屏，CYD）和 NM-CYD-C5 的多功能射频扩展板。（2026-11-09 · 未知 · 6★，文案为自动翻译，细节以原仓库为准）",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/RockBase-lab/NM-RF-HAT",
+     "stars": 6,
+     "created": "2026-11-09"
+    },
+    {
+     "id": "20261219-c137-rm100",
+     "kind": "hw",
+     "t": "C137-RM100：百年历险——一款由 ESP32-S3 和本地 A",
+     "d": "百年历险——一款由 ESP32-S3 和本地 AI 驱动的开源机器人。（2026-12-17 · Python · 4★，文案为自动翻译，细节以原仓库为准）",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/bit-magic/C137-RM100",
+     "stars": 4,
+     "created": "2026-12-17"
+    },
+    {
+     "id": "20261219-cardputer",
+     "kind": "ai",
+     "t": "cardputer：集成十三款应用，ESP32-S3打造口袋电脑",
+     "d": "cardputer集成十三款应用，包括笔记、语音、翻译和代码代理，支持七种AI后端，无需API密钥。Markdown笔记可直接导入Obsidian，支持可编辑主题、BLE键盘模式和红外遥控。但需注意，该系统仅适用于ESP32-S3开发板，不支持其他型号。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/urazalievf/cardputer",
+     "stars": 8,
+     "created": "2026-08-24"
+    },
+    {
+     "id": "20261219-esp32-tiny-llm",
+     "kind": "ai",
+     "t": "ESP32-Tiny-LLM：在ESP32上运行260K参数的微型LLM模型",
+     "d": "本仓库包含260K参数的微型LLM模型及其在ESP32开发板上的C/Arduino代码，支持带PSRAM和不带PSRAM的运行，通过硬件基准测试评估了不同内存访问模式下的性能。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Circuit-Digest/ESP32-Tiny-LLM",
+     "stars": 6,
+     "created": "2026-09-23"
+    },
+    {
+     "id": "20261219-vision-bass-player",
+     "kind": "ai",
+     "t": "vision-bass-player：将低频音效无线传输至低音炮",
+     "d": "Vision Pro与Apple TV播放器，通过BLE技术将观影的低频音效无线传输至有源低音炮，同时全频段音效通过耳机播放。项目无需Mac即可构建，支持免费Apple ID侧载。使用ESP32作为接收器，实现无线连接。",
+     "hw": "ESP32",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/muzam2/vision-bass-player",
+     "stars": 5,
+     "created": "2026-11-08"
+    },
+    {
+     "id": "20261219-earbud-bridge",
+     "kind": "ai",
+     "t": "earbud-bridge：利用Soundcore耳塞麦克风与AI助手交互",
+     "d": "本项目允许用户通过Soundcore AeroFit 2 AI耳塞的麦克风与自家的AI助手进行语音交互，实现语音转文字、语音备忘录等功能。项目基于ESP32开发板，无需账户、API密钥或云端服务，但非官方项目，不包含制造商代码。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/PopaSpinka/earbud-bridge",
+     "stars": 4,
+     "created": "2026-12-13"
+    },
+    {
+     "id": "20261219-logarithm-techathon",
+     "kind": "ai",
+     "t": "logarithm-techathon：基于浏览器控制的6自由度机械臂模拟与控制平台",
+     "d": "该项目打造了一个基于浏览器的6自由度工业机械臂模拟与控制平台，支持多种控制方式，包括摇杆、键盘、语音、自主PIN输入、LLM代理和摄像头手势控制。然而，项目在实现手部跟踪功能时遇到了技术挑战。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Nafiz001/logarithm-techathon",
+     "stars": 4,
+     "created": "2026-07-10"
+    }
+   ]
   }
  ],
  "legacy": [
