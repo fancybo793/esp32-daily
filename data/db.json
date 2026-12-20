@@ -5673,6 +5673,131 @@
      "created": "2026-07-10"
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "id": "20261220-crossfade-reader",
+     "kind": "hw",
+     "t": "crossfade-reader：为ESP32-S3设备带来蓝牙音频播放的电子阅读器固件",
+     "d": "这款基于ESP32-S3的电子阅读器固件，支持通过蓝牙LE音频播放音乐、有声书和播客，同时提供天气、日历、交通时间和星座运势等信息。它基于CrossPoint Reader开发，增加了音频播放功能，但需注意，它并非官方项目。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/crossfade-reader/crossfade-reader",
+     "stars": 8,
+     "created": "2026-12-11"
+    },
+    {
+     "id": "20261220-thunder-gauge-dash",
+     "kind": "hw",
+     "t": "thunder-gauge-dash：轻巧仪表盘，ESP32助力摩托车升级",
+     "d": "专为Thunder Gauge Lite设计，采用ESP32-2432S028R模块，通过K-Line读取ECU数据，GPS信息同步显示，无需Wi-Fi连接，蓝牙连接即可使用，为Honda Wave 110i摩托车提供便捷的仪表盘体验。",
+     "hw": "ESP32-2432S028R模块",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/tn-nonthawat/thunder-gauge-dash",
+     "stars": 5,
+     "created": "2026-12-01"
+    },
+    {
+     "id": "20261220-waveshare-esp32-s3-rlcd-4-2",
+     "kind": "hw",
+     "t": "waveshare-esp32-s3-rlcd-4.2：智能家居语音助手，一触即达",
+     "d": "Waveshare ESP32-S3-RLCD-4.2 是一款专为 Home Assistant 设计的语音助手卫星，具备阳光可读的反射色显示屏、I2S 麦克风和扬声器，以及 WS2812 状态 LED，支持电池供电。通过语音控制智能家居，实时显示重要事件，但需注意其兼容性和配置复杂性。",
+     "hw": "ESP32-S3-RLCD-4.2 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/hookmt/waveshare-esp32-s3-rlcd-4.2",
+     "stars": 5,
+     "created": "2026-11-16"
+    },
+    {
+     "id": "20261220-esp32tocrt",
+     "kind": "hw",
+     "t": "esp32tocrt：ESP32直通CRT电视测试卡，无需额外配件",
+     "d": "该项目利用经典ESP32通过两根跳线直接向复古CRT电视发送VHF频道4的电视测试卡信号和+4.5 MHz FM音频，无需额外配件，但需注意安全。",
+     "hw": "ESP32-WROOM-32（ESP32-D0WD-V3）",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/patrickslom/esp32tocrt",
+     "stars": 4,
+     "created": "2026-12-18"
+    },
+    {
+     "id": "20261220-led-sync-controller",
+     "kind": "hw",
+     "t": "LED-sync-controller：实时同步屏幕与LED灯光，打造个性化智能照明系统",
+     "d": "LED CNTRL 是一款基于 ESP32 的智能 Ambilight 系统，可实时同步电脑屏幕颜色和音频，实现地址可寻址 RGB LED 的灯光效果。支持多显示器，音频可视化，自定义灯光效果，亮度调节等功能。目前处于原型阶段，尚未经过硬件测试。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Siddharth3188/LED-sync-controller",
+     "stars": 4,
+     "created": "2026-11-11"
+    },
+    {
+     "id": "20261220-phonon-tts-esp32-s3",
+     "kind": "ai",
+     "t": "phonon-tts-esp32-s3：基于ESP32-S3的离线语音合成解决方案",
+     "d": "本项目为ESP32-S3开发板提供离线语音合成功能，采用Phonon 4.5M TTS技术，支持自定义C++推理引擎和ESP-IDF应用，但需自行下载并烧录模型权重。",
+     "hw": "ESP32-S3开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/wprudencio/phonon-tts-esp32-s3",
+     "stars": 4,
+     "created": "2026-12-15"
+    },
+    {
+     "id": "20261220-eccles-esp32-smart-bike",
+     "kind": "ai",
+     "t": "eccles-esp32-smart-bike：基于ESP32的智能摩托车控制系统",
+     "d": "Eccles Smart Bike项目将ESP32集成到摩托车中，实现语音控制、WiFi/蓝牙连接，并通过Android应用和Web UI进行实时控制。项目提供现成的固件和APK，方便快速测试，但需要一定的嵌入式编程基础。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Igwe-Starking/eccles-esp32-smart-bike",
+     "stars": 4,
+     "created": "2026-06-29"
+    },
+    {
+     "id": "20261220-esp32-max35-tv",
+     "kind": "ai",
+     "t": "esp32-max35-tv：ESPHome 固件 + 设置",
+     "d": "ESPHome 固件 + 设置，将 Spotpear ESP32-S3 MAX35-TV 变为本地 Hermes 语音面板（HA 语音助手，通过 rusty4444/hermes-voice-ha-integration 使用 Hermes 作为对话代理）。（2026-09-21 · Python · 4★，文案为自动翻译，细节以原仓库为准）",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/byjaps/esp32-max35-tv",
+     "stars": 4,
+     "created": "2026-09-21"
+    },
+    {
+     "id": "20261220-home-assistant-passive-speaker-amplifier",
+     "kind": "ai",
+     "t": "home-assistant-passive-speaker-amplifier-v5：将任何被动音箱连接至Home A",
+     "d": "本项目通过ESP32开发板，利用ESPHome和SendSpin等开源软件，将任何被动音箱连接至Home Assistant，实现多房间同步音频和TTS通知。无需云服务，无需订阅，无需额外集成。但需要一定的DIY能力。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/HouseWaves/home-assistant-passive-speaker-amplifier-v5",
+     "stars": 4,
+     "created": "2026-09-08"
+    },
+    {
+     "id": "20261220-circuitheroeslm",
+     "kind": "ai",
+     "t": "circuitheroesLM：ESP32-S3上运行的离线工程语言模型",
+     "d": "在ESP32-S3上实现离线运行的工程语言模型，采用原生C语言开发，无需云端支持，探索边缘AI的极限。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/lakshveerrao/circuitheroesLM",
+     "stars": 4,
+     "created": "2026-08-02"
+    }
+   ]
   }
  ],
  "legacy": [
