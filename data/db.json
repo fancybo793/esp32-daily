@@ -5798,6 +5798,131 @@
      "created": "2026-08-02"
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "id": "20261221-nomodem-relay",
+     "kind": "hw",
+     "t": "nomodem-relay：基于NoModem的ESP32-S31以太网-LTE传感器中继",
+     "d": "nomodem-relay是一款基于NoModem的ESP32-S31以太网-LTE传感器中继，它可以将有线设备通过LTE网络连接到服务器。无需额外硬件，只需将传感器、PLC或小型计算机连接到以太网端口即可。但请注意，该设备仅适用于实验室环境，需要遵守相关频率使用规定。",
+     "hw": "ESP32-S31",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/alphafox02/nomodem-relay",
+     "stars": 9,
+     "created": "2026-12-20"
+    },
+    {
+     "id": "20261221-esphacluster",
+     "kind": "hw",
+     "t": "EspHaCluster：仅需一个Wi-Fi插槽连接数十个ESP32/ESP8266传感器",
+     "d": "该项目通过ESP-NOW加密 mesh 网络技术，实现一个Wi-Fi插槽连接多个ESP32/ESP8266传感器，解决传统Wi-Fi连接的瓶颈，如AP客户端与空气时间耗尽、WPA2/DHCP能耗高、单网关易失效等问题。",
+     "hw": "ESP32/ESP8266",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/lellosant/EspHaCluster",
+     "stars": 9,
+     "created": "2026-12-16"
+    },
+    {
+     "id": "20261221-esp-brain",
+     "kind": "hw",
+     "t": "ESP-Brain：打造独立AI记忆设备，摆脱单一AI服务限制",
+     "d": "ESP-Brain是一款基于ESP32-S3 N16R8的便携式AI记忆设备，支持可移除的USB存储。它旨在让个人知识、项目背景和AI生成的记忆独立于任何单一AI提供商、账户或订阅，无需外部推理提供者。",
+     "hw": "ESP32-S3 N16R8",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/dhruvchhabra29/ESP-Brain",
+     "stars": 6,
+     "created": "2026-12-06"
+    },
+    {
+     "id": "20261221-bmw-i3-wican-mqtt-dashboard",
+     "kind": "hw",
+     "t": "BMW-i3-WiCAN-MQTT-Dashboard：宝马i3智能家居伴侣，实现车辆数据实时监控与远程控制",
+     "d": "本项目为宝马i3的开源固件，通过ESP32读取车辆电池、充电、轮胎等数据，并通过MQTT协议发送至智能家居系统。支持远程锁车、预加热空调等功能，但需注意操作风险。",
+     "hw": "ESP32",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/hanneshoerti/BMW-i3-WiCAN-MQTT-Dashboard",
+     "stars": 6,
+     "created": "2026-12-06"
+    },
+    {
+     "id": "20261221-virtuallcdhdmi",
+     "kind": "hw",
+     "t": "VirtualLCDhdmi：将RP2350板变身虚拟SPI显示屏，支持多种微控制器，实现HDMI输出",
+     "d": "VirtualLCDhdmi项目将RP2350板转化为虚拟SPI显示屏，兼容ESP32、STM32等多种微控制器，通过HDMI接口将显示屏内容输出至电视或显示器。项目无需修改其他微控制器的固件和图形库，支持多种显示屏规格，但需要额外硬件支持640×480分辨率。",
+     "hw": "RP2350板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/TomaszOp/VirtualLCDhdmi",
+     "stars": 6,
+     "created": "2026-12-13"
+    },
+    {
+     "id": "20261221-cheap-arm-act",
+     "kind": "ai",
+     "t": "cheap_arm_act：低成本实现视觉-语言-动作机器人学习",
+     "d": "本项目提供了一种低于15美元的超低成本、可复制的4自由度机械臂，基于ACT和ROS 2 Humble框架，通过Python编程实现视觉-语言-动作（VLA）和动作块化（ACT）。项目亮点在于在免费Kaggle GPU上训练端到端视觉运动策略，并在标准笔记本电脑CPU上部署到25Hz的确定性行为控制循环中。然而，入门门槛较高，需要一定的编程和机器人技术基础。",
+     "hw": "一块ESP32开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/lamlilac123/cheap_arm_act",
+     "stars": 19,
+     "created": "2026-12-16"
+    },
+    {
+     "id": "20261221-memory-bread",
+     "kind": "ai",
+     "t": "memory-bread：便携式AI语音笔记，离线录音，云端转写",
+     "d": "记忆面包是一款开源的ESP32-S3墨水屏AI录音卡，支持离线录音和云端语音转写。它可以将WAV文件转换为文字笔记，无需订阅，方便用户随身携带，随时记录灵感。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Shawn-TKD/memory-bread",
+     "stars": 11,
+     "created": "2026-08-09"
+    },
+    {
+     "id": "20261221-tiny-voice",
+     "kind": "ai",
+     "t": "tiny-voice：离线语音识别，无需网络训练",
+     "d": "为资源受限设备提供离线语音识别引擎，无需网络连接或重新训练，可学习新词汇和命令。以M5Stack Core2为首个目标，实现智能家居自动化。",
+     "hw": "M5Stack Core2",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/juansebsol/tiny-voice",
+     "stars": 6,
+     "created": "2026-12-03"
+    },
+    {
+     "id": "20261221-bilge-xiaozhi-esp32-stack",
+     "kind": "ai",
+     "t": "bilge-xiaozhi-esp32-stack：本地三服务器栈打造ESP32语音机器人",
+     "d": "本地部署Bilge LLM、Whisper ASR和Xiaozhi Server，实现ESP32语音机器人，无需云端依赖，保障隐私和低延迟，技术门槛较高。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Metehan2018/bilge-xiaozhi-esp32-stack",
+     "stars": 5,
+     "created": "2026-12-18"
+    },
+    {
+     "id": "20261221-cbahack",
+     "kind": "ai",
+     "t": "CbaHack：REHAR 在 24 小时的黑客马拉松期间开发完",
+     "d": "REHAR 在 24 小时的黑客马拉松期间开发完成，结合了 ESP32 机器人技术、YOLO 计算机视觉和网络遥测技术，能够实时检测和估算花生收获损失。🥇 第 1 名 – 农业赛道 | 🥈 第 2 名 – 人工智能赛道。（2026-09-12 · Jupyter Notebook · 4★，文案为自动翻译，细节以原仓库为准）",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/EnzoFernandezz11/CbaHack",
+     "stars": 4,
+     "created": "2026-09-12"
+    }
+   ]
   }
  ],
  "legacy": [
