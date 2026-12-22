@@ -5923,6 +5923,131 @@
      "created": "2026-09-12"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "id": "20261222-chipcell",
+     "kind": "hw",
+     "t": "ChipCell：单芯片实现LTE基站",
+     "d": "ESP32-S31单芯片集成LTE基站功能，支持测试SIM认证和网页服务，iPhone 16和vivo S17t测试通过，需在授权屏蔽室操作。",
+     "hw": "ESP32-S31",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/whstudio123/ChipCell",
+     "stars": 693,
+     "created": "2026-12-21"
+    },
+    {
+     "id": "20261222-newmodem",
+     "kind": "hw",
+     "t": "newmodem：基于Rust的ESP32-S3 5G NR手机（UE）",
+     "d": "基于Rust语言开发的ESP32-S3 5G NR手机（UE）项目，实现了5G NR的注册、ping操作和跨小区切换，无需依赖，运行在PC和ESP32-S3上，但需要高性能的硬件支持。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/HeroesLament/newmodem",
+     "stars": 131,
+     "created": "2026-12-20"
+    },
+    {
+     "id": "20261222-cyd-obd2",
+     "kind": "hw",
+     "t": "CYD-OBD2：ESP32车载诊断工具，支持蓝牙ELM327，实现车辆自检与故障代码读取",
+     "d": "本工具基于ESP32和蓝牙ELM327，为车辆提供OBD-II诊断功能，支持车辆自检和故障代码读取，并通过WiFi网页进行数据查看和OTA更新。支持多种车型，但ESP32-S3/C3等板子无法直接连接Classic ELM327。",
+     "hw": "ESP32-2432S028, ILI9341, Bluetooth Classic ELM327",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Grey-Lancaster/CYD-OBD2",
+     "stars": 6,
+     "created": "2026-12-01"
+    },
+    {
+     "id": "20261222-gradient-zero",
+     "kind": "hw",
+     "t": "Gradient_Zero：基于ESP32的色彩分拣传送带，无需OpenCV或云服务",
+     "d": "ESP32-CAM视觉识别，Wi-Fi连接，伺服分拣，无需OpenCV或云服务，实现色彩分拣功能，但需注意颜色识别可能受光照影响。",
+     "hw": "ESP32开发板，ESP32-CAM，伺服电机，HC-SR04超声波传感器",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/AbdallahMabrouk1/Gradient_Zero",
+     "stars": 6,
+     "created": "2026-11-09"
+    },
+    {
+     "id": "20261222-sunlu-s2",
+     "kind": "hw",
+     "t": "sunlu-s2：本地控制FilaDryer S2，保留原显示与功能",
+     "d": "本项目为SUNLU FilaDryer S2提供本地ESP32-S3控制，保留原显示、触摸按键和LED环，通过Web仪表盘进行操作。使用C++编写，支持自定义程序、智能干燥等功能，但需注意硬件版本和安装要求。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Chris-Abe/sunlu-s2",
+     "stars": 5,
+     "created": "2026-12-12"
+    },
+    {
+     "id": "20261222-nova",
+     "kind": "ai",
+     "t": "Nova：15岁少年打造的开源桌面机器人",
+     "d": "Nova 是一款开源的桌面人形机器人，结合3D打印、ESP32、计算机视觉和AI技术，旨在让机器人技术更亲民、易学。项目由15岁少年发起，16岁完成，旨在降低成本，让更多人能接触和学习机器人技术。",
+     "hw": "ESP32",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/danielhany987-cloud/Nova",
+     "stars": 4,
+     "created": "2026-08-07"
+    },
+    {
+     "id": "20261222-esp32-s3-voice-satellite",
+     "kind": "ai",
+     "t": "esp32-s3-voice-satellite：本地唤醒词，隐私优先的智能家居语音助手",
+     "d": "为 Home Assistant 打造的本地语音助手卫星，采用 ESP32-S3-DevKitC-1U 开发板，集成 INMP441 麦克风和 MAX98357A 扬声器放大器，支持本地唤醒词检测、语音识别和语音合成，无需蓝牙模块，实现完全本地化操作，保护用户隐私。",
+     "hw": "ESP32-S3-DevKitC-1U (N8R8), INMP441 麦克风, MAX98357A 扬声器放大器",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Vilda007/esp32-s3-voice-satellite",
+     "stars": 3,
+     "created": "2026-08-19"
+    },
+    {
+     "id": "20261222-fayasai",
+     "kind": "ai",
+     "t": "FayasAI：ESP32语音助手，动画界面，高速语音识别",
+     "d": "FayasAI项目将ESP32、OLED屏幕、触摸按钮和I2S麦克风结合，打造了一个便携式语音助手。它拥有60FPS全动画界面，支持Groq的高速Whisper和Llama 3.3 API，但可能需要一定的编程基础。",
+     "hw": "ESP32开发板、SSD1306 OLED屏幕、触摸按钮、INMP441 I2S麦克风",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/MohammadFayasKhan/FayasAI",
+     "stars": 3,
+     "created": "2026-07-06"
+    },
+    {
+     "id": "20261222-aura",
+     "kind": "ai",
+     "t": "AURA：打造智能AI机器人助手",
+     "d": "A.U.R.A 是一款基于 ESP32 的开源 AI 机器人，集成了语音控制、动画眼睛、障碍物检测和网页仪表盘等功能，但需要一定的编程基础和硬件支持。",
+     "hw": "ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/abcaryan14ET/AURA",
+     "stars": 3,
+     "created": "2026-07-03"
+    },
+    {
+     "id": "20261222-personal-assistant-voltio",
+     "kind": "ai",
+     "t": "personal-assistant-Voltio：基于ESP32-S3的语音助手原型",
+     "d": "Voltio-Beta是一款基于ESP32-S3的语音助手原型，可通过语音指令唤醒，具备语音识别、情感表达等功能，但目前仅支持有线连接。",
+     "hw": "ESP32-S3",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/ellyhp/personal-assistant-Voltio",
+     "stars": 3,
+     "created": "2026-11-15"
+    }
+   ]
   }
  ],
  "legacy": [
