@@ -6048,6 +6048,131 @@
      "created": "2026-11-15"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "id": "20261223-open-hardware-bom",
+     "kind": "hw",
+     "t": "open-hardware-bom：AI硬件BOM一站式解决方案",
+     "d": "提供ESP32、Raspberry Pi等硬件的BOM清单，包含价格、规格、来源等信息，助力DIY爱好者轻松组装硬件。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/momoq/open-hardware-bom",
+     "stars": 15,
+     "created": "2026-12-22"
+    },
+    {
+     "id": "20261223-aeris",
+     "kind": "hw",
+     "t": "aeris：无需摄像头和麦克风的Wi-Fi动作感应",
+     "d": "ESP32读取2.4GHz信号变化，通过神经网络识别动作，如行走、拍手、蹲下或跳跃。技术亮点在于利用Wi-Fi信号而非摄像头或麦克风进行动作感应，但作为研究原型，不适用于安全、安全和医疗系统。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/i-anasop/aeris",
+     "stars": 6,
+     "created": "2026-12-15"
+    },
+    {
+     "id": "20261223-hawkridge-esp32-mmwave-radar-tracker",
+     "kind": "hw",
+     "t": "hawkridge-esp32-mmwave-radar-tracker：桌面级24GHz雷达追踪器，实现多目标追踪与实",
+     "d": "本项目基于ESP32-S3 mmWave雷达模块，实现桌面级24GHz雷达追踪器。通过Wi-Fi将追踪到的移动目标位置发送至Arduino GIGA R1显示单元，实时绘制雷达扫描图，并根据目标距离发出不同频率的蜂鸣声。项目更新了Arduino ESP32 mmWave雷达项目，无需打印文件，适合进阶用户。",
+     "hw": "ESP32-S3、Ai-Thinker RD-03D模块、Arduino GIGA R1、GIGA Display Shield",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ToolKnox/hawkridge-esp32-mmwave-radar-tracker",
+     "stars": 5,
+     "created": "2026-12-09"
+    },
+    {
+     "id": "20261223-espdomo",
+     "kind": "hw",
+     "t": "EspDomo：打造智能家居中枢，ESP32-S3智能设备管理",
+     "d": "基于ESP32-S3的智能家居中枢，支持Z-Wave、IP摄像头、MQTT等多种智能设备，实现自动化管理。虽支持多设备，但初级版本暂不支持控制器复制和设备固件更新。",
+     "hw": "ESP32-S3-DevKitC-1",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/rschiefer/EspDomo",
+     "stars": 4,
+     "created": "2026-12-12"
+    },
+    {
+     "id": "20261223-cardputer-adv-soundboard",
+     "kind": "hw",
+     "t": "Cardputer-ADV-Soundboard：打造个性化音效键盘，无需SD卡",
+     "d": "Cardputer-ADV-Soundboard是一款为M5Stack Cardputer ADV设计的可定制音效键盘，拥有36个按键和动画像素艺术。通过基于浏览器的Web Studio创建自定义音效和动画，无需SD卡即可使用。然而，由于Web Studio的兼容性问题，可能需要不断尝试以找到最佳工作状态。",
+     "hw": "M5Stack Cardputer ADV",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kariagepompadour/Cardputer-ADV-Soundboard",
+     "stars": 4,
+     "created": "2026-12-16"
+    },
+    {
+     "id": "20261223-ltvox-esp32c3",
+     "kind": "ai",
+     "t": "ltvox-esp32c3：ESP32-C3离线语音合成，无需PSRAM",
+     "d": "LtVox轻语为ESP32-C3提供离线中英文语音合成功能，无需额外PSRAM，支持U16模型和发音词库，通过串口发送文字即可实现语音播放，操作简便。",
+     "hw": "ESP32-C3",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/lotsbiss/ltvox-esp32c3",
+     "stars": 8,
+     "created": "2026-12-20"
+    },
+    {
+     "id": "20261223-chibi-tts-esp32",
+     "kind": "ai",
+     "t": "chibi-tts-esp32：ESP32专用离线日语语音合成，支持CoreP4X与CoreS3",
+     "d": "为ESP32开发板提供离线日语语音合成功能，支持CoreP4X和CoreS3芯片，实现快速音声合成，并可与Keshin2D联动。无需PC和网络连接，即可实现日语朗读。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Corvelis/chibi-tts-esp32",
+     "stars": 4,
+     "created": "2026-12-21"
+    },
+    {
+     "id": "20261223-ev-bharat",
+     "kind": "ai",
+     "t": "EV-Bharat：AI赋能，推动印度电动汽车普及与管理",
+     "d": "EV-Bharat 是一款先进的AI集成平台，旨在简化印度市场的电动汽车（EV）的采用和管理。它通过ESP32/BMS等底层车辆硬件与高级预测智能之间架起桥梁，但面临技术融合的挑战。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ashwin8332/EV-Bharat",
+     "stars": 3,
+     "created": "2026-07-25"
+    },
+    {
+     "id": "20261223-qianrs",
+     "kind": "ai",
+     "t": "qianrs：STM32F429平台多项目实践，ESP32智能家居系统创新应用",
+     "d": "围绕STM32F429平台完成智能导航仪、李萨茹图形测量仪等项目，实现多模态交互与图形动态渲染；ESP32智能家居系统采用三层架构，部署大模型实现本地语音交互。",
+     "hw": "STM32F429, ESP32",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/chenyilin077-ctrl/qianrs",
+     "stars": 3,
+     "created": "2026-07-09"
+    },
+    {
+     "id": "20261223-esp32-chat-assistant",
+     "kind": "ai",
+     "t": "Esp32-chat-assistant：集成AI语音助手与CAN网关，离线操作OLED菜单",
+     "d": "ESP32-S3 AI语音助手与CAN网关项目，集成WakeNet唤醒词、云ASR→LLM→TTS语音合成，支持16kHz PCM音频输出，可远程控制STM32节点。本地OLED菜单离线可用，但需注意项目初期版本线缆配置。",
+     "hw": "ESP32-S3 MCU，INMP441麦克风，MAX98357A放大器，SSD1306 OLED，电机，LED，STM32F103节点+TJA1050收发器",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/3209235361-wq/Esp32-chat-assistant",
+     "stars": 3,
+     "created": "2026-07-23"
+    }
+   ]
   }
  ],
  "legacy": [
