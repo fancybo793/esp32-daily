@@ -6173,6 +6173,131 @@
      "created": "2026-07-23"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "id": "20261224-esp-gamedash",
+     "kind": "hw",
+     "t": "ESP-GameDash：基于ESP32的多游戏加载器，支持SD卡存储与快速切换",
+     "d": "ESP-GameDash是一款专为ESP32设计的多游戏加载器，通过1.8英寸ST7735 SPI显示屏、MicroSD卡和5个按钮实现游戏运行。它利用ESP32分区表，将加载器永久存储在`factory`分区，游戏以`.bin`文件形式存储在FAT32 MicroSD卡中。无需每次都通过USB重新烧录，选择游戏后即可快速启动。但需要一定的硬件基础和编程能力。",
+     "hw": "ESP32开发板、1.8英寸ST7735 SPI显示屏、MicroSD卡模块",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/abay-em/ESP-GameDash",
+     "stars": 7,
+     "created": "2026-11-15"
+    },
+    {
+     "id": "20261224-id3-tpms-display",
+     "kind": "hw",
+     "t": "ID3-TPMS-Display：大众ID.3蓝牙胎压小屏，ESP32-C3圆屏显示四轮气压",
+     "d": "为大众ID.3等MEB平台车型打造，利用ESP32-C3和1.28英寸圆屏，被动监听BLE胎压传感器广播，实时显示四轮气压。项目开源，成本约280元，适合DIY爱好者。",
+     "hw": "ESP32-C3, 1.28英寸圆屏, 胎压传感器",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/Vinceli-9527/ID3-TPMS-Display",
+     "stars": 5,
+     "created": "2026-11-17"
+    },
+    {
+     "id": "20261224-cyd-spotify",
+     "kind": "hw",
+     "t": "CYD-Spotify：独立Spotify控制器，支持专辑封面显示",
+     "d": "为ESP32打造独立Spotify控制器，支持专辑封面显示，无需PC应用或桥接设备，通过Wi-Fi直接与Spotify Web API通信。功能丰富，包括播放控制、库管理、屏幕保护等，但需要Spotify Premium和特定ESP32开发板。",
+     "hw": "ESP32-2432S028R",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ToMeRhh/CYD-Spotify",
+     "stars": 5,
+     "created": "2026-12-14"
+    },
+    {
+     "id": "20261224-fromthestars-cyd-tarot-and-horoscope",
+     "kind": "hw",
+     "t": "FromTheStars-CYD-tarot-and-horoscope-：ESP32黄屏显示每日塔罗牌与运势",
+     "d": "为ESP32黄屏显示定制，提供每日塔罗牌占卜和星座运势，支持Wi-Fi连接获取日期，操作简便，界面可爱。",
+     "hw": "ESP32-2432S028R",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/chloefromthestars-glitch/FromTheStars-CYD-tarot-and-horoscope-",
+     "stars": 5,
+     "created": "2026-11-10"
+    },
+    {
+     "id": "20261224-imu-sensor-nodes",
+     "kind": "hw",
+     "t": "imu-sensor-nodes：基于ESP32和STM32G431的ICM-20948运动传感器节点",
+     "d": "本项目通过ESP32和STM32G431实现ICM-20948运动传感器的数据采集和传输，支持ESP-NOW和CAN总线通信，为运动数据采集提供了一种高效解决方案。项目难点在于对CAN总线的配置和调试，需要一定的硬件知识。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Ali-Saadatpour/imu-sensor-nodes",
+     "stars": 4,
+     "created": "2026-12-09"
+    },
+    {
+     "id": "20261224-esp32s3-ai",
+     "kind": "ai",
+     "t": "-ESP32S3-AI-：智慧运动指导系统集成语音控制豆包AI与K230视觉计数",
+     "d": "该项目基于 ESP32-S3 构建全链路智慧运动指导系统。具备本地离线语音唤醒（你好小智）支持 9 条命令及云端豆包 AI 对话交互，配合 K230 视觉芯片实时检测俯卧撑深蹲等动作并自动计数评估。硬件端通过 ESP-NOW 协议同步手表心率血氧数据，Flutter APP 实时上传查看运动数据。系统实现了语音与视觉的双模态交互，但离线命令库仅限 9 条，复杂语义理解仍依赖云端服务。",
+     "hw": "ESP32-S3 开发板 + K230 视觉模块 + 摄像头 + 智能手表",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Zhou-best/-ESP32S3-AI-",
+     "stars": 3,
+     "created": "2026-07-09"
+    },
+    {
+     "id": "20261224-stackchan-matchday",
+     "kind": "ai",
+     "t": "stackchan-matchday：世界杯观赛智能伴侣",
+     "d": "Stack-chan Matchday 是一个轻量级mod和Python LAN watcher，将CoreS3机器人变成世界杯观赛伴侣。它显示Kalshi概率、ESPN分数和评论，通过TTS双语语音反应，包括气球、灯光和头部动作。用户可通过手机选择比赛。限制：只读伴侣，不交易或提供投建议；数据来自公共API，可能滞后或变化；需保持watcher电脑唤醒并共享可信LAN。",
+     "hw": "M5Stack CoreS3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/xymeow/stackchan-matchday",
+     "stars": 3,
+     "created": "2026-07-10"
+    },
+    {
+     "id": "20261224-voicekit",
+     "kind": "ai",
+     "t": "VoiceKit：为ESP32-S3打造全功能语音交互库",
+     "d": "基于C++17，支持TTS、STT、实时对话等功能，轻松实现语音交互应用，但需注意AI服务连接和API密钥管理。",
+     "hw": "M5Stack CoreS3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/calmtechnology-ch/VoiceKit",
+     "stars": 3,
+     "created": "2026-11-14"
+    },
+    {
+     "id": "20261224-esp32-tinyml-vibration-monitor",
+     "kind": "ai",
+     "t": "esp32-tinyml-vibration-monitor：基于ESP32的边缘AI振动异常检测系统",
+     "d": "本项目利用ESP32和MPU6050加速度计，通过TinyML技术实现边缘AI振动异常检测，无需依赖云端，准确率达到99.28%。系统通过MQTT与Node-RED仪表盘交互，并支持邮件报警和EEPROM异常记录，但需要具备一定的编程基础。",
+     "hw": "ESP32开发板、MPU6050加速度计",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/IBRAHIM-YAGMAHAN/esp32-tinyml-vibration-monitor",
+     "stars": 3,
+     "created": "2026-06-28"
+    },
+    {
+     "id": "20261224-esp32s3-component-vision",
+     "kind": "ai",
+     "t": "esp32s3-component-vision：ESP32-S3实时识别电子元件，Web串口实时查看",
+     "d": "本项目在ESP32-S3上实现实时电子元件分类，采用TinyML和MobileNet INT8模型，通过Web串口实时查看识别结果。训练过程简单，但无法识别LED、二极管和电位器。",
+     "hw": "ESP32-S3开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Hosseinbalazadeh/esp32s3-component-vision",
+     "stars": 3,
+     "created": "2026-10-09"
+    }
+   ]
   }
  ],
  "legacy": [
