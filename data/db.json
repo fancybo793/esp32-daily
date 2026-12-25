@@ -6298,6 +6298,131 @@
      "created": "2026-10-09"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "id": "20261225-espectacle",
+     "kind": "hw",
+     "t": "espectacle：用iPhone扫描，ESP32驱动3D LED显示",
+     "d": "ESPectacle项目利用iPhone扫描户外LED灯，ESP32-S2控制器驱动LED，实现空间感知动画。无需复杂编程，只需简单扫描和设置。",
+     "hw": "ESP32-S2",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/spinbot/espectacle",
+     "stars": 5,
+     "created": "2026-11-25"
+    },
+    {
+     "id": "20261225-vision-car",
+     "kind": "hw",
+     "t": "vision-car：基于ESP32-S3的视觉语音小车，支持摄像头图传、OLED表情和双电机控制",
+     "d": "这款视觉小车基于XiaoZhi ESP32的ESP32-S3芯片，集成了GC0308摄像头、ES8388音频和SSD1306 OLED表情功能，可实现摄像头图传、语音交互和双电机遥控。项目使用ESP-IDF 5.5.4开发，但请注意，硬件接线与限制需参照视觉小车接线说明，且软件项目非整车安全控制系统。",
+     "hw": "ESP32-S3、GC0308摄像头、ES8388音频、SSD1306 OLED",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/mohutubiao/vision-car",
+     "stars": 5,
+     "created": "2026-12-07"
+    },
+    {
+     "id": "20261225-litterbox-vision",
+     "kind": "hw",
+     "t": "litterbox-vision：智能猫砂盆监控，ESP32双屏展示猫咪行为",
+     "d": "ESP32-S3猫砂盆监控项目，利用双AMOLED显示屏和MiniCPM视觉技术，实时记录猫咪使用情况，并通过独立循环演示功能展示猫咪行为，实现智能化的宠物管理。项目对硬件要求较高，需要具备一定的编程基础。",
+     "hw": "Waveshare ESP32-S3-CAM-OV5640, Waveshare ESP32-S3-Touch-AMOLED-1.75, Waveshare E",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/emwstudio/litterbox-vision",
+     "stars": 4,
+     "created": "2026-11-16"
+    },
+    {
+     "id": "20261225-smart-waste-sorting-robot",
+     "kind": "hw",
+     "t": "smart-waste-sorting-robot：基于ESP32-CAM与计算机视觉的智能垃圾分类机器人",
+     "d": "该项目利用ESP32-CAM和计算机视觉技术，实现了对纸、塑料和金属罐的实时分类。技术亮点在于边缘推理图像分类器的应用，但需要保证连续三帧检测到高置信度结果才能触发分类动作，这在一定程度上限制了处理速度。",
+     "hw": "ESP32-CAM，MG995伺服电机",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/hazemali1107/smart-waste-sorting-robot",
+     "stars": 3,
+     "created": "2026-11-23"
+    },
+    {
+     "id": "20261225-inpiperobotv2-pbl4-articulated-pipe-insp",
+     "kind": "hw",
+     "t": "InPIPERobotV2-PBL4-Articulated-Pipe-Inspection：基于ESP32-C3的管道",
+     "d": "Da Nang大学技术学院开发的80mm管道检测机器人，采用ESP32-C3、DRV8833、MPU6050和USB内窥镜摄像头，实现管道内部的高清视频检测，但需解决信号干扰问题。",
+     "hw": "ESP32-C3、DRV8833、MPU6050、USB内窥镜摄像头",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/phanlamking2k5-debug/InPIPERobotV2-PBL4-Articulated-Pipe-Inspection",
+     "stars": 3,
+     "created": "2026-12-08"
+    },
+    {
+     "id": "20261225-nanoglia",
+     "kind": "ai",
+     "t": "nanoglia：运行时加载TensorFlow Lite模型，无需堆栈和RTOS",
+     "d": "基于Rust的嵌入式AI推理引擎，支持在ESP32等微控制器上运行TensorFlow Lite模型，无需堆栈、RTOS或供应商SDK，实现模型热更新，无需重新烧录固件，同时提供高精度和高速率。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/AlixANNERAUD/nanoglia",
+     "stars": 4,
+     "created": "2026-11-03"
+    },
+    {
+     "id": "20261225-lite-rehab-mvp",
+     "kind": "ai",
+     "t": "lite-rehab-mvp：融合可穿戴传感与视觉反馈的康复训练原型",
+     "d": "该项目展示了融合可穿戴IMU传感、独立MaixCAM2视觉以及实时上肢康复反馈的LiteRehab Fusion原型。技术亮点包括ESP32可穿戴设备与MaixCAM2视觉系统的结合，但需注意该原型并非医疗设备，不用于诊断或治疗。",
+     "hw": "ESP32开发板，MaixCAM2摄像头，MPU6050传感器",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ydh0411/lite-rehab-mvp",
+     "stars": 4,
+     "created": "2026-07-12"
+    },
+    {
+     "id": "20261225-whisperstick",
+     "kind": "ai",
+     "t": "WhisperStick：基于ESP32-S3的语音交互设备，提供完整固件和应用示例",
+     "d": "WhisperStick是一款基于ESP32-S3的语音交互设备，包含固件、示例应用和开发文档，支持GPIO、电源、显示、音频和BLE等功能，适合开发状态面板、快捷控制器等应用。",
+     "hw": "MicStick PCB V14，ESP32-S3-WROOM-1-N16R8",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ApexLGF/WhisperStick",
+     "stars": 3,
+     "created": "2026-11-15"
+    },
+    {
+     "id": "20261225-xiao-ips-display-esp32s3",
+     "kind": "ai",
+     "t": "XIAO-IPS-Display-ESP32S3：探索XIAO IPS显示屏的ESP32-S3版应用",
+     "d": "本仓库提供XIAO IPS显示屏（ESP32-S3）板的动手测试，涵盖显示、触摸、IMU、麦克风、按钮、电池感应、microSD和Wi-Fi等功能。通过Arduino草图进行硬件测试，并探索TinyML和微型语言模型的应用，但1.14英寸和0.96英寸版本尚未测试。",
+     "hw": "Seeed XIAO IPS Display (ESP32-S3) 板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Mjrovai/XIAO-IPS-Display-ESP32S3",
+     "stars": 3,
+     "created": "2026-10-01"
+    },
+    {
+     "id": "20261225-echoos",
+     "kind": "ai",
+     "t": "ECHOos：为失智者打造的记忆辅助智能眼镜",
+     "d": "ECHOos是一款为失智者设计的智能眼镜固件，集成了设备端AI和长期记忆功能。它通过记录对话和提供引导，帮助用户回忆生活中的细节。然而，对隐私的担忧可能成为推广的障碍。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/GitGudScrubss/ECHOos",
+     "stars": 3,
+     "created": "2026-10-26"
+    }
+   ]
   }
  ],
  "legacy": [
