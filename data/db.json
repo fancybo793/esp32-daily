@@ -6673,6 +6673,131 @@
      "created": "2026-11-23"
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "id": "20261228-elv1",
+     "kind": "hw",
+     "t": "ELV1：在ESP32-S3上实现24FPS高清视频播放",
+     "d": "ELV1项目在ESP32-S3上实现了24FPS、800x448的高清视频播放，无需额外视频硬件，且压缩效果优于H.264，为低成本微控制器带来了全新的视频处理能力。",
+     "hw": "Waveshare ESP32-S3-Touch-LCD-7",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/emresurucu/ELV1",
+     "stars": 141,
+     "created": "2026-12-24"
+    },
+    {
+     "id": "20261228-round-gauge",
+     "kind": "hw",
+     "t": "round-gauge：ESP32-S3 AMOLED圆形仪表盘，蓝牙LE OBD数据，离线OpenStreetMap地",
+     "d": "ESP32-S3 AMOLED圆形仪表盘，集成十六面仪表盘，支持蓝牙LE OBD数据读取，内置离线OpenStreetMap地图，运行在Waveshare ESP32-S3-Touch-AMOLED-1.75开发板上，通过蓝牙适配器读取车辆数据，但需自行制作地图数据。",
+     "hw": "Waveshare ESP32-S3-Touch-AMOLED-1.75",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/zhengnanli/round-gauge",
+     "stars": 99,
+     "created": "2026-12-26"
+    },
+    {
+     "id": "20261228-segmentcrew",
+     "kind": "hw",
+     "t": "SegmentCrew：黄屏动画时钟，七段工人每分钟更新时间",
+     "d": "使用ESP32和黄屏显示，通过Wi-Fi同步时间，蓝牙设置，每分钟更新动画显示时间。项目处于beta阶段，可能存在屏幕差异、工人重叠等问题。",
+     "hw": "ESP32-2432S028",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/pcupit/SegmentCrew",
+     "stars": 52,
+     "created": "2026-12-27"
+    },
+    {
+     "id": "20261228-game",
+     "kind": "hw",
+     "t": "game：ESP32打造迷你开放世界驾驶游戏",
+     "d": "ESP32-C3打造迷你开放世界驾驶游戏，3D城市、日夜变化、行人交通，通过编码实现流畅画面。非商业项目，需具备编程基础。",
+     "hw": "ESP32-C3 开发板，GC9A01 圆形显示屏，KY-040 旋转编码器",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/mtesp32/game",
+     "stars": 26,
+     "created": "2026-12-01"
+    },
+    {
+     "id": "20261228-geared-utility-yoke-underactuated-wcr",
+     "kind": "hw",
+     "t": "Geared-Utility-Yoke-Underactuated-WCR：双电机磁力攀爬机器人，ESP32编码器差动驱",
+     "d": "本项目是一款结合永磁吸附与齿轮式欠驱动布局的磁力攀爬机器人。采用N42级NdFeB永磁阵列和Q235低碳钢托架，磁路气隙可调。基于ESP32-S3控制器和TB6612驱动板，实现两通道差动驱动，配备编码器反馈。但当前版本在垂直表面和过渡面上的适应性仍有待提升。",
+     "hw": "ESP32-S3控制器，TB6612驱动板，N42级NdFeB永磁阵列，Q235低碳钢托架",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/GUYU198/Geared-Utility-Yoke-Underactuated-WCR",
+     "stars": 3,
+     "created": "2026-11-22"
+    },
+    {
+     "id": "20261228-daacoo",
+     "kind": "ai",
+     "t": "daacoo：实时语音AI，ESP32打造智能玩具与设备",
+     "d": "基于ESP32的AI语音助手硬件解决方案，支持100+语音AI模型，通过FastAPI服务器实现实时语音交互，适用于AI玩具、伴侣和设备。但需要自行联系购买硬件。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/deepopen-com/daacoo",
+     "stars": 207,
+     "created": "2026-12-27"
+    },
+    {
+     "id": "20261228-esp32-voice-dial",
+     "kind": "ai",
+     "t": "esp32-voice-dial：基于ESP32-S3的无线语音控制器，实现macOS上的语音输入与AI辅助",
+     "d": "VoiceDial是一款基于ESP32-S3-Touch-AMOLED-1.75C的无线语音控制器，支持BLE HID宏垫和AI配额伴侣，可在macOS上实现语音输入和Markdown文本转换。它具有一键无线语音输入功能，并通过加密的BLE GATT特征传输16 kHz IMA ADPCM压缩的音频。此外，它还具备反应式触摸屏UI和可选的AI配额与代理HUD，但电池续航能力有限。",
+     "hw": "ESP32-S3-Touch-AMOLED-1.75C",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/yuheng-66/esp32-voice-dial",
+     "stars": 11,
+     "created": "2026-12-11"
+    },
+    {
+     "id": "20261228-itwalks",
+     "kind": "ai",
+     "t": "itwalks：3D打印自制机器人犬， Claude Code技能定制与测试",
+     "d": "本项目提供免费3D打印机器人犬套件，用户可自行打印和组装。利用Claude Code技能，用户可一键定制机器人犬的配置，如更换腿部长度或添加摄像头。项目需ESP32开发板、伺服电机等硬件，对打印和组装有一定要求。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/abdumutalipabay0/itwalks",
+     "stars": 6,
+     "created": "2026-12-23"
+    },
+    {
+     "id": "20261228-esp32-s3-offline-llm-spanish",
+     "kind": "ai",
+     "t": "esp32-s3-offline-llm-spanish：在ESP32-S3上实现离线西班牙语LLM",
+     "d": "本项目在ESP32-S3 N16R8上实现了100%离线的西班牙语语言模型，无需外部库，使用C++双核引擎，支持SentencePiece BPE和Scratchpad数学运算，为嵌入式AI应用提供强大的语言处理能力。",
+     "hw": "ESP32-S3 N16R8",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kevinmm44z/esp32-s3-offline-llm-spanish",
+     "stars": 6,
+     "created": "2026-12-20"
+    },
+    {
+     "id": "20261228-kome-tts-esp32",
+     "kind": "ai",
+     "t": "kome-tts-esp32：米粒级ESP32日文语音合成库",
+     "d": "专为ESP32系列开发，实现52KB闪存、59KB内存的日本语语音合成，支持ESP32、S3、C3、P4。基于kome-tts的非官方C++移植，体积小巧，但需注意其依赖的多个开源项目。",
+     "hw": "ESP32（无印）、S3、C3、P4",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kyoro/kome-tts-esp32",
+     "stars": 4,
+     "created": "2026-12-27"
+    }
+   ]
   }
  ],
  "legacy": [
