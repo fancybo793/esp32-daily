@@ -6798,6 +6798,131 @@
      "created": "2026-12-27"
     }
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "id": "20261229-smartbrew-espresso",
+     "kind": "hw",
+     "t": "smartbrew-espresso：控制压力流量，精准冲泡意式咖啡",
+     "d": "SmartBrew 是一个开源的 ESP32-S3 意式咖啡机配置文件控制器，实现压力和流量配置文件、重力截止、触摸屏和蓝牙秤集成。技术亮点包括多阶段压力/流量控制、通过蓝牙秤精准停止冲泡。限制是仅支持带有振动泵和低压瞬时按钮的机器，如 Gemilai 3007L，不支持旋转泵或机械杠杆机器。",
+     "hw": "ESP32-S3 开发板",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/smartlife3d/smartbrew-espresso",
+     "stars": 9,
+     "created": "2026-11-25"
+    },
+    {
+     "id": "20261229-desk-knob",
+     "kind": "hw",
+     "t": "desk-knob：打造多功能桌面控制器",
+     "d": "将Waveshare ESP32-S3-Knob-Touch-LCD-1.8变身USB音量旋钮、桌面显示器、录音机和PC媒体信息显示，支持Wi-Fi和蓝牙连接，蓝牙音箱播放，与Claude互动。操作简便，但需注意音量控制可能影响定时器。",
+     "hw": "Waveshare ESP32-S3-Knob-Touch-LCD-1.8",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/TimeLincoln/desk-knob",
+     "stars": 7,
+     "created": "2026-12-22"
+    },
+    {
+     "id": "20261229-miar-talk",
+     "kind": "hw",
+     "t": "miar-talk：实时连接ESP32的Web语音通信系统",
+     "d": "MIAR Talk项目通过ASP.NET Core、WebSockets和数字音频流技术，实现了浏览器与ESP32设备之间的实时语音通信，旨在构建一个互联网连接的按需对讲系统，但目前仅支持半双工通信。",
+     "hw": "ESP32",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/miarmely/miar-talk",
+     "stars": 4,
+     "created": "2026-12-19"
+    },
+    {
+     "id": "20261229-esp32-camera-mjpeg",
+     "kind": "hw",
+     "t": "esp32-camera-mjpeg：基于ESP32-CAM的实时视频流服务器，支持多客户端同时观看",
+     "d": "本项目利用ESP32-CAM模块实现实时视频流服务，采用FreeRTOS三任务并行处理，支持多路浏览器同时观看MJPEG视频流。项目亮点在于其三任务并行架构，信号量帧同步以及客户端队列管理，但需要注意的是，由于硬件限制，视频帧率可能无法达到30FPS。",
+     "hw": "ESP32-CAM（HIWONDER S3 CAM），OV2640摄像头",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/father1-bit/esp32-camera-mjpeg",
+     "stars": 3,
+     "created": "2026-12-04"
+    },
+    {
+     "id": "20261229-lookout",
+     "kind": "hw",
+     "t": "lookout：手持检测摄像头追踪器无人机",
+     "d": "Lookout 是一个手持检测设备，使用 ESP32-C5 监听 Wi-Fi 和 Bluetooth，扫描摄像头、追踪器、无人机等威胁，报告 HIGH/MED/LOW 级别。技术亮点包括被动扫描、FIND 定向功能、RADAR 雷达显示。限制是依赖特定硬件板，且被动扫描可能遗漏主动设备。",
+     "hw": "Waveshare ESP32-C5-Touch-LCD-3.5",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/slickrick773/lookout",
+     "stars": 3,
+     "created": "2026-12-20"
+    },
+    {
+     "id": "20261229-xiao-robot-lab",
+     "kind": "ai",
+     "t": "XIAO-Robot-Lab：将旧手机变身桌面宠物，ESP32赋能AI机器人",
+     "d": "Spark项目将旧Android手机变身桌面宠物，通过ESP32实现动作控制，可选LLM进行规划。使用蓝牙、手机摄像头，无需复杂设置，即可实现视觉交互和语音对话。",
+     "hw": "ESP32开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/AYproject/XIAO-Robot-Lab",
+     "stars": 137,
+     "created": "2026-12-25"
+    },
+    {
+     "id": "20261229-smart-basket",
+     "kind": "ai",
+     "t": "Smart_Basket：AI智能回收箱自动分类",
+     "d": "Smart_Basket项目是一个端到端的AI智能回收箱，能感知、识别、分类并自动分拣可回收物。采用YOLO26计算机视觉、FastAPI后端、React前端和ESP32硬件实现。技术亮点包括实时图像处理和物理分拣。真实门槛是需要ESP32开发板和GPU支持运行PyTorch模型。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/MOHAMED020EGY01/Smart_Basket",
+     "stars": 5,
+     "created": "2026-08-28"
+    },
+    {
+     "id": "20261229-esp32-deepgram-voice-agent",
+     "kind": "ai",
+     "t": "esp32-deepgram-voice-agent：ESP32语音助手，单板实现语音交互与可视化",
+     "d": "ESP32语音助手项目，基于Deepgram API实现语音识别、语言模型和语音合成，通过单板实现麦克风采集、语音识别、语言处理和扬声器输出，同时具备触控屏幕和频谱分析UI，无需额外设备。",
+     "hw": "Waveshare ESP32-S3-Touch-AMOLED-1.75C",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/dg-edcharbeneau/esp32-deepgram-voice-agent",
+     "stars": 3,
+     "created": "2026-08-21"
+    },
+    {
+     "id": "20261229-buddy-esp32",
+     "kind": "ai",
+     "t": "buddy-esp32：结合ESP32硬件与Python AI的物理AI机器人伴侣",
+     "d": "BuddyESP32是一款结合ESP32硬件和Python AI的物理AI机器人伴侣，它集成了伺服动机构、动态OLED眼睛和情感表达，并拥有Whisper语音识别、LLM推理和神经文本到语音功能。虽然项目提供了详细的设置指南，但可能需要一定的编程基础来配置和运行。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/HIMANK9506/buddy-esp32",
+     "stars": 2,
+     "created": "2026-11-04"
+    },
+    {
+     "id": "20261229-eve",
+     "kind": "ai",
+     "t": "eve：手持语音输入笔，解放双手，提升效率",
+     "d": "手持式语音输入笔，通过USB或蓝牙LE连接，实现语音转文字功能。支持本地语音识别和可选的云端识别，无需安装驱动，即插即用。适用于AI编程、聊天等场景，解放双手，提高工作效率。",
+     "hw": "ESP32-S",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/TomasHarmer/eve",
+     "stars": 2,
+     "created": "2026-11-17"
+    }
+   ]
   }
  ],
  "legacy": [
