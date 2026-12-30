@@ -6923,6 +6923,131 @@
      "created": "2026-11-17"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "id": "20261230-bootmyhouse",
+     "kind": "hw",
+     "t": "bootmyhouse：打造家庭智能中枢",
+     "d": "bootmyhouse项目基于Raspberry Pi构建家庭智能中枢，实现墙面显示屏、DOS和Teletext仪表盘、ESP32显示屏、供暖、灯具、Zigbee等功能，通过代码定制化适配家庭需求，但需自行调整设备名称和服务。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/smLondon/bootmyhouse",
+     "stars": 13,
+     "created": "2026-12-28"
+    },
+    {
+     "id": "20261230-voice-cube",
+     "kind": "hw",
+     "t": "voice-cube：3D打印立方体，集成智能家居控制与语音助手",
+     "d": "这款3D打印的立方体是Home Assistant的房间节点，集成了语音控制、LED环、传感器、红外和433 MHz遥控功能。使用ESP32-S3和ESPHome，实现本地语音控制和智能家居自动化，但需要一定的硬件制作和编程基础。",
+     "hw": "ESP32-S3（N16R8）",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/rossmarkflo/voice-cube",
+     "stars": 11,
+     "created": "2026-12-24"
+    },
+    {
+     "id": "20261230-aiocgate",
+     "kind": "hw",
+     "t": "aiocgate：ESP32-S3打造独立APRS iGate",
+     "d": "将ESP32-S3与AIOC和FM收音机结合，实现独立APRS iGate功能。支持1200波特AX.25、Wi-Fi、APRS-IS等，无需电脑即可操作，但首次安装需使用电脑。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/s1lviu/aiocgate",
+     "stars": 8,
+     "created": "2026-12-24"
+    },
+    {
+     "id": "20261230-t-linux",
+     "kind": "hw",
+     "t": "t-linux：为ESP32-S3打造原生Linux系统，支持显示、键盘、触摸等",
+     "d": "LilyGO T-Deck搭载ESP32-S3芯片，运行原生Linux系统，支持显示、键盘、触摸等，提供Bash、MicroPython等工具，但受限于无MMU，程序运行需谨慎。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/steitec/t-linux",
+     "stars": 6,
+     "created": "2026-12-13"
+    },
+    {
+     "id": "20261230-rubise-home-alarm",
+     "kind": "hw",
+     "t": "RUBISE_Home_Alarm：智能家居安全守护者，无需YAML配置",
+     "d": "RUBISE_Home_Alarm是一款运行在Home Assistant中的家庭报警系统，无需YAML配置即可使用。它支持多种安全功能，如手机离场自动布防、SOS求救、指纹识别等，并能与现有传感器、ESPHome、MQTT和433 MHz设备协同工作。然而，它对硬件的兼容性有一定要求，需要一块ESP32开发板。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Durin-Dragonspire/RUBISE_Home_Alarm",
+     "stars": 6,
+     "created": "2026-12-26"
+    },
+    {
+     "id": "20261230-hardwire",
+     "kind": "ai",
+     "t": "hardwire：AI智能硬件工作台，ESP32开发利器",
+     "d": "Hardwire是一个专为ESP32、Arduino、Raspberry Pi Pico和STM32设计的本地AI智能硬件工作台。它能够根据您的库存自动选择组件，进行3D布线设计，编写并烧录固件，支持虚拟或真实板子测试，并生成可打印的机箱。然而，目前仍处于alpha版本，部分功能可能不稳定。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Keven-Crick/hardwire",
+     "stars": 144,
+     "created": "2026-12-29"
+    },
+    {
+     "id": "20261230-lumi-voice",
+     "kind": "ai",
+     "t": "lumi-voice：打造专属你的智能家居语音卫星",
+     "d": "Lumi 是一款可定制的智能家居语音卫星，搭载圆形 AMOLED 显示屏，通过 ESPHome 固件运行于 Waveshare ESP32-S3-Touch-AMOLED-1.75 开发板上，完全由 Home Assistant 控制。无需额外应用或账户，与你的智能家居系统无缝对接，但需具备一定的编程基础。",
+     "hw": "Waveshare ESP32-S3-Touch-AMOLED-1.75",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Lumi-Family/lumi-voice",
+     "stars": 35,
+     "created": "2026-08-12"
+    },
+    {
+     "id": "20261230-offgrid-os",
+     "kind": "ai",
+     "t": "offgrid-os：融合LoRa mesh与Meshtastic OS，ESP32-S3双协议MeshCore与Rep",
+     "d": "Off-Grid OS是一款集LoRa mesh和Meshtastic OS于一体的开源固件，支持ESP32-S3双协议MeshCore与Repeater模式，具备原生触摸UI、Web控制台和独立聊天PWA，适用于LILYGO T-Deck Plus和Heltec V3等板子，但Heltec V3的PSRAM容量较小，可能限制了扩展性。",
+     "hw": "LILYGO T-Deck Plus, Heltec WiFi LoRa 32 V3, ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/marcho78/offgrid-os",
+     "stars": 17,
+     "created": "2026-12-28"
+    },
+    {
+     "id": "20261230-hero-esp32",
+     "kind": "ai",
+     "t": "Hero-ESP32：开源语音助手固件，为XIAO ESP32-S3 Sense赋能",
+     "d": "Hero是一款开源的语音助手固件，专为Seeed Studio XIAO ESP32-S3 Sense设计，支持Hey Hero唤醒词和SH1107 OLED显示屏动画，基于官方 Xiaozhi ESP32 项目，无需复杂配置。",
+     "hw": "XIAO ESP32-S3 Sense、128x128 SH1107 OLED、MAX98357A I2S",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/vikramsinghvirdi/Hero-ESP32",
+     "stars": 5,
+     "created": "2026-08-07"
+    },
+    {
+     "id": "20261230-iphone-ble-agent",
+     "kind": "ai",
+     "t": "iphone-ble-agent：用5美元ESP32-S3打造iPhone蓝牙鼠标键盘控制器",
+     "d": "本项目将ESP32-S3开发板变身iPhone蓝牙鼠标键盘，无需越狱，支持自然曲线操作，仅需10秒Web闪存。技术亮点在于利用Vision LLM，无需额外应用，实现原生iOS蓝牙HID功能。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/wenhanting/iphone-ble-agent",
+     "stars": 4,
+     "created": "2026-12-16"
+    }
+   ]
   }
  ],
  "legacy": [
