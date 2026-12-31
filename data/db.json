@@ -7048,6 +7048,131 @@
      "created": "2026-12-16"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "id": "20261231-esp-open-radio",
+     "kind": "hw",
+     "t": "esp-open-radio：开源蓝牙低功耗控制器，为ESP芯片提供开放无线电链路层",
+     "d": "为ESP芯片提供开源的蓝牙低功耗控制器，替代了Espressif的闭源BLE控制器，支持NimBLE和TrouBLE，适用于ESP32-C3、ESP32-S3、ESP32-C5、ESP32-C6、ESP32-S31等型号，但部分功能可能需要实验验证。",
+     "hw": "ESP32-C3、ESP32-S3、ESP32-C5、ESP32-C6、ESP32-S31",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/simantic-dev/esp-open-radio",
+     "stars": 126,
+     "created": "2026-12-14"
+    },
+    {
+     "id": "20261231-esp-now-home",
+     "kind": "hw",
+     "t": "ESP-Now-Home：打造全本地化智能家居系统",
+     "d": "ESP-Now-Home项目基于ESP32硬件，构建了一个无云的智能家居系统，支持加密的ESP-NOW节点、Web应用、本地Alexa语音控制、摄像头等，无需服务器，无需云服务。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/orlandil/ESP-Now-Home",
+     "stars": 10,
+     "created": "2026-11-28"
+    },
+    {
+     "id": "20261231-pixel-fr",
+     "kind": "hw",
+     "t": "pixel-fr：ESP32驱动，支持英法双语设置",
+     "d": "为GeekMagic Pixel Display 64×32（ESP32）提供替代固件，支持英文和法文设置页面，但需注意，此为非官方项目，未经GeekMagic官方认证，且为AI编写，使用需谨慎。",
+     "hw": "GeekMagic Pixel Display 64×32",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Seb14-Mod/pixel-fr",
+     "stars": 5,
+     "created": "2026-12-11"
+    },
+    {
+     "id": "20261231-esp32s31-audio-studio",
+     "kind": "hw",
+     "t": "ESP32S31-Audio-Studio：轻量级Windows原生WebView2 + WinUSB伴侣应用，实现ES",
+     "d": "为ESP32-S31蓝牙音频适配器打造的原生、超轻量级Windows桌面伴侣应用，支持经典A2DP和LE音频双模式编解码器控制，提供9模块可视化DSP架，电池监控，便携式自启动和IAP固件更新。无需手动安装驱动，直接连接Windows 10/11的WinUSB Bulk端点，但需注意，该应用对系统资源占用较高。",
+     "hw": "ESP32-S31蓝牙音频适配器",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/lishuo4096/ESP32S31-Audio-Studio",
+     "stars": 4,
+     "created": "2026-12-28"
+    },
+    {
+     "id": "20261231-fp2-miot-bridge",
+     "kind": "hw",
+     "t": "fp2-miot-bridge：ESP32本地桥接Aqara FP2至米家传感器，支持HomeKit与Home Assi",
+     "d": "本桥接器利用ESP32/C3/S3本地直连Aqara FP2，将其转换为米家存在传感器，并支持HomeKit与Home Assistant接入。技术亮点在于超低延迟和多分区独立控制，但需注意需要ESP32开发板。",
+     "hw": "ESP32/C3/S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/casatift/fp2-miot-bridge",
+     "stars": 4,
+     "created": "2026-12-26"
+    },
+    {
+     "id": "20261231-inkpad",
+     "kind": "ai",
+     "t": "inkpad：便携式电子纸记事本，AI助手随行",
+     "d": "inkpad 是一款便携式电子纸记事本，搭载 Waveshare ESP32-S3-ePaper-3.97，支持开源固件和3D打印外壳。它集成了待办事项、笔记、语音记事和AI助手等功能，旨在提供无干扰的书写体验。虽然项目为个人项目，无保修，但提供了AI助手适配指南，方便用户根据个人需求进行调整。",
+     "hw": "Waveshare ESP32-S3-ePaper-3.97",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/werther41/inkpad",
+     "stars": 23,
+     "created": "2026-12-30"
+    },
+    {
+     "id": "20261231-aiphonecall",
+     "kind": "ai",
+     "t": "AIPhoneCall：AI语音助手一键拨打电话，智能接听漏电",
+     "d": "利用AI技术实现手机蓝牙免持通话，支持语音助手一键拨打电话、智能接听漏电。项目支持Raspberry Pi和ESP32，目前ESP32版本正在征集实作。技术亮点在于实时语音AI处理，但需要自行实现数据库和行事历的集成。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ooropuloo/AIPhoneCall",
+     "stars": 14,
+     "created": "2026-12-28"
+    },
+    {
+     "id": "20261231-owly-bot",
+     "kind": "ai",
+     "t": "Owly-Bot：桌面智能小夜莺",
+     "d": "Owly-Bot 是一款基于 ESP32 的开源桌面智能小夜莺，支持实时 Lua 编程，可作为宠物陪伴，并能与 Claude Code 互动，实现电话提醒、音乐切换等功能。但需注意，其功能受限于 Lua 脚本和硬件性能。",
+     "hw": "M5Stack Core2",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/vilaksh01/Owly-Bot",
+     "stars": 6,
+     "created": "2026-12-21"
+    },
+    {
+     "id": "20261231-voxcal",
+     "kind": "ai",
+     "t": "voxcal：基于ESP32的语音控制日历助手",
+     "d": "VoxCal是一款基于ESP32硬件的语音控制日历助手，通过FastAPI和n8n引擎实现日历管理和任务自动化，但需注意其依赖的LLM模型可能存在性能限制。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/AnshMNSoni/voxcal",
+     "stars": 5,
+     "created": "2026-08-31"
+    },
+    {
+     "id": "20261231-awa-tts-esp32",
+     "kind": "ai",
+     "t": "awa-tts-esp32：粟粒级音声合成，ESP32系列通用",
+     "d": "这款库实现了在ESP32系列（包括ESP32、S3、C3、P4）上运行的日本语文本到语音转换，仅占用39KB闪存和27KB RAM（ESP32-S3），支持汉字和假名混合文本的即时语音输出。虽然模型和发音功能有限，但其在资源占用上的极致压缩使其成为资源受限设备上的理想选择。",
+     "hw": "ESP32系列开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/kyoro/awa-tts-esp32",
+     "stars": 3,
+     "created": "2026-12-27"
+    }
+   ]
   }
  ],
  "legacy": [
