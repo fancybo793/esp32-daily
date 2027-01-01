@@ -7173,6 +7173,131 @@
      "created": "2026-12-27"
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "id": "20270101-esp32-multiband-sdr",
+     "kind": "hw",
+     "t": "esp32-multiband-sdr：ESP32-C6多频段SDR接收器，解锁未修改ESP32-C6的无线电频谱",
+     "d": "本项目为ESP32-C6开发的多频段SDR接收器，支持363-492, 713-972, 1071-1461和1800-7321 MHz频段。利用ESP32-C6的2.4 GHz接收器和10-bit I/Q转换器，实现软件定义无线电功能。但项目仅提供接收功能，不包含传输功能。",
+     "hw": "ESP32-C6开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kbeckmann/esp32-multiband-sdr",
+     "stars": 121,
+     "created": "2026-12-29"
+    },
+    {
+     "id": "20270101-yoke-air-radar",
+     "kind": "hw",
+     "t": "yoke-air-radar：ESP32-C3打造无线信号景观",
+     "d": "ESP32-C3开发板结合Wi-Fi、蓝牙LE和CSI技术，将无线信号转化为视觉艺术，实现桌面上的动态信号景观。项目支持在线体验，无需开发板，但需注意天气数据可能不准确。",
+     "hw": "ESP32-C3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/caoqianism/yoke-air-radar",
+     "stars": 9,
+     "created": "2026-12-31"
+    },
+    {
+     "id": "20270101-baretooth",
+     "kind": "hw",
+     "t": "baretooth：为ESP32添加经典蓝牙音频支持",
+     "d": "baretooth项目为ESP32-C3、C6、S3等芯片提供了蓝牙经典音频（A2DP）支持，无需额外硬件，即可实现音乐播放、耳机控制等功能，让蓝牙耳机和扬声器兼容性更强，但需注意目前仅支持部分ESP32型号。",
+     "hw": "ESP32-C3/C6/S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/pcider/baretooth",
+     "stars": 6,
+     "created": "2026-12-23"
+    },
+    {
+     "id": "20270101-esp32-local-ai-robot",
+     "kind": "hw",
+     "t": "esp32-local-ai-robot：不到百元打造本地AI桌面机器人，零代码部署",
+     "d": "ESP32-S3-CAM 桌面机器人项目，不到100元即可实现语音交互、视觉识别、AI陪聊等功能，支持Antigravity一键部署，无需编写代码。",
+     "hw": "ESP32-S3-CAM 开发板，OV2640 摄像头，INMP441 麦克风，MAX98357A 功放，ST7789 彩屏",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Michaelmikesllg/esp32-local-ai-robot",
+     "stars": 3,
+     "created": "2026-12-27"
+    },
+    {
+     "id": "20270101-activetrackinglantern",
+     "kind": "hw",
+     "t": "ActiveTrackingLantern：独立追踪索尼ZV-E1与DJI云台联动无手机需求",
+     "d": "该项目为索尼ZV-E1相机提供独立追踪功能，可无需手机直接控制DJI RS系列云台，实现自动对焦坐标提取，技术亮点在于无需额外硬件，但需注意不同相机型号或固件版本可能存在兼容性问题。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/alexeiu/ActiveTrackingLantern",
+     "stars": 3,
+     "created": "2026-12-20"
+    },
+    {
+     "id": "20270101-claude-agent-control",
+     "kind": "ai",
+     "t": "claude-agent-control：实时监控Claude Code会话，ESP32触控显示屏管理",
+     "d": "实时显示所有Claude Code会话状态，包括运行、等待和完成，通过ESP32-S3触控显示屏进行操作。支持快速启动新会话，并可通过触摸筛选和切换会话。技术亮点在于结合了ESP-IDF、LVGL和FastAPI等技术，但需要具备一定的编程基础。",
+     "hw": "Waveshare ESP32-S3-Touch-LCD-7",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/chrisbeach/claude-agent-control",
+     "stars": 5,
+     "created": "2026-11-21"
+    },
+    {
+     "id": "20270101-note4c-voice",
+     "kind": "ai",
+     "t": "note4c-voice：ESP32-S3语音转文字，彩色电子纸记录笔记",
+     "d": "为Zectrix Note4C开发，基于ESP32-S3的语音转文字固件，支持彩色电子纸显示，实现语音输入、文字记录，方便快捷。虽支持多语言，但设置和界面目前仅限俄语。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ati/note4c-voice",
+     "stars": 2,
+     "created": "2026-11-08"
+    },
+    {
+     "id": "20270101-notplaud",
+     "kind": "ai",
+     "t": "NotPlaud：本地化AI录音转文字神器",
+     "d": "NotPlaud是一款基于ESP32-S3的DIY录音转文字工具，无需云端存储，支持本地化Whisper语音识别和GGUF总结，无需订阅，音频数据安全可控，但尚未在真实硬件上测试。",
+     "hw": "ESP32-S3",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/Ranbo-codez/NotPlaud",
+     "stars": 2,
+     "created": "2026-10-29"
+    },
+    {
+     "id": "20270101-dsh-dafeiyu-butler",
+     "kind": "ai",
+     "t": "dsh-dafeiyu-butler：打造智能家庭管家，ESP32语音终端，深度定制AI助手",
+     "d": "DeepSeek Harness上的家庭AI管家插件，支持智能家居控制、家庭记忆、语音交互等功能，运行在ESP32上，无需电脑即可操作，为您的智能家居生活提供便捷。",
+     "hw": "ESP32开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/jimyddd01-coder/dsh-dafeiyu-butler",
+     "stars": 2,
+     "created": "2026-11-04"
+    },
+    {
+     "id": "20270101-echooooo",
+     "kind": "ai",
+     "t": "Echooooo：本地语音与硬件记忆工作台",
+     "d": "Echooooo 是一款本地优先的个人声音与随身硬件记忆工作台，支持Mac、iOS、Watch和ESP32，具备离线语音识别和Obsidian同步功能。它将多种设备上的语音和媒体内容汇总，通过离线语音模型完成转写和整理，同步至本地知识库，无需依赖云端服务。",
+     "hw": "ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/zujianzhao4-coder/Echooooo",
+     "stars": 2,
+     "created": "2026-12-14"
+    }
+   ]
   }
  ],
  "legacy": [
