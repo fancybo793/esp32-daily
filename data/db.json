@@ -7298,6 +7298,131 @@
      "created": "2026-12-14"
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "id": "20270102-airplay-esp32",
+     "kind": "hw",
+     "t": "airplay-esp32：为ESP32-C3打造AirPlay 2音响固件，无需PSRAM，手机即可设置，自动更新",
+     "d": "为ESP32-C3打造AirPlay 2音响固件，无需PSRAM，手机即可设置，自动更新。基于rbouteiller/airplay-esp32项目，支持PCM5102音频板，无需电脑和账户。适合DIY音响爱好者，入门级项目。",
+     "hw": "ESP32-C3 SuperMini，GY-PCM5102音频板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/bryjohns/airplay-esp32",
+     "stars": 17,
+     "created": "2026-12-31"
+    },
+    {
+     "id": "20270102-toyota-tss2-mmwave-radar",
+     "kind": "hw",
+     "t": "toyota-tss2-mmwave-radar：将丰田TSS2毫米波雷达改造为独立探测雷达",
+     "d": "将废弃的丰田TSS2毫米波雷达（Denso 88210-33120，77 GHz）改造为独立探测雷达，通过CAN总线模拟摄像头，实现实时雷达显示。项目运行在ESP32-C6板上，并定制了电池供电的载板。虽然实现了独立运行，但需要解决与摄像头市场匹配的问题。",
+     "hw": "ESP32-C6开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/antiburen/toyota-tss2-mmwave-radar",
+     "stars": 10,
+     "created": "2026-12-16"
+    },
+    {
+     "id": "20270102-depth-trainer",
+     "kind": "hw",
+     "t": "Depth-Trainer：深度训练玩具，ESP32与激光传感器助力",
+     "d": "深度训练玩具，采用ESP32和激光传感器测量深度、计数和保持时间，提供奖励和惩罚。支持多种模式，两人对战，配备振动玩具和OpenShock惩罚系统。需具备一定的编程基础。",
+     "hw": "ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/freake190/Depth-Trainer",
+     "stars": 5,
+     "created": "2026-12-31"
+    },
+    {
+     "id": "20270102-cardputer-adv-multios",
+     "kind": "hw",
+     "t": "cardputer-adv-multios：集成多操作系统，ESP32-S3打造复古电脑体验",
+     "d": "本项目为M5Stack Cardputer ADV（ESP32-S3FN8）开发板搭载了Waveshare 2.4英寸非触摸SPI LCD，支持DOS/Win、Linux等多操作系统，实现复古电脑功能。技术亮点在于集成多种操作系统，但0 PSRAM限制了运行大型应用。",
+     "hw": "M5Stack Cardputer ADV (ESP32-S3FN8)",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/yrlmz14/cardputer-adv-multios",
+     "stars": 4,
+     "created": "2026-12-11"
+    },
+    {
+     "id": "20270102-openwrist",
+     "kind": "hw",
+     "t": "openwrist：高尔夫挥杆腕部传感器，ESP32-S3助力精准追踪",
+     "d": "OpenWrist是一款开源高尔夫腕部传感器，采用ESP32-S3和两个BNO085 IMU，通过浏览器应用程序进行数据采集和分析。它能够实时测量腕部角度，自动捕捉挥杆数据，并支持3D打印支架。虽然仍在测试中，但该设备有望为高尔夫爱好者提供精准的挥杆数据，助力提升球技。需要注意的是，该设备目前处于开发阶段，部分功能可能尚未完善。",
+     "hw": "ESP32-S3 + BNO085 IMU",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/open-flight/openwrist",
+     "stars": 4,
+     "created": "2026-12-04"
+    },
+    {
+     "id": "20270102-speaker-ai-esp32",
+     "kind": "ai",
+     "t": "speaker-ai-esp32：打造便携式AI语音助手Dexter",
+     "d": "基于ESP32-S3 DIY便携式AI语音助手Dexter，支持印尼语和英语语音交互，可控制智能家居设备。硬件采用现成模块焊接，软件基于xiaozhi-esp32修改，但电池续航尚未测试。",
+     "hw": "ESP32-S3-N16R8，OLED显示屏，按钮，18650电池",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/RaihanAlfarij/speaker-ai-esp32",
+     "stars": 6,
+     "created": "2026-11-17"
+    },
+    {
+     "id": "20270102-bap",
+     "kind": "ai",
+     "t": "bap：专为ESP32-S3打造的可爱越南语音助手",
+     "d": "为Seeed SenseCAP Watcher（ESP32-S3）打造，直接连接Google Gemini Live，无需中转服务器。支持LVGL原生界面，内置语音应用、电台、音乐工具，支持设备端设置和OTA更新。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/vietanhdev/bap",
+     "stars": 6,
+     "created": "2026-11-16"
+    },
+    {
+     "id": "20270102-lark",
+     "kind": "ai",
+     "t": "lark：纯血统家庭语音与屏幕乐器，ESP32-S3触控屏智能助手",
+     "d": "Lark项目打造了一款受 Braun / Teenage Engineering 启发的家庭语音与屏幕乐器，采用ESP32-S3触控屏，集成本地语音识别和合成技术，支持定时器、天气和Delta Chat等功能，但需要具备一定的编程基础。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/adonm/lark",
+     "stars": 4,
+     "created": "2026-11-19"
+    },
+    {
+     "id": "20270102-eva-assistente-pessoal",
+     "kind": "ai",
+     "t": "eva-assistente-pessoal：基于ESP32-S3的语音助手EVA，本地化语音交互体验",
+     "d": "EVA是一个用Python开发的巴西葡萄牙语语音助手，基于Home Assistant、Whisper和Piper等技术，目前已在PC上完成测试，未来将搭载ESP32-S3开发板和圆形显示屏。",
+     "hw": "ESP32-S3开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/viniciusodin/eva-assistente-pessoal",
+     "stars": 3,
+     "created": "2026-12-29"
+    },
+    {
+     "id": "20270102-meu-dot",
+     "kind": "ai",
+     "t": "meu-dot：掌中ChatGPT，语音交互新体验",
+     "d": "meu-dot将圆形AMOLED板变成掌中ChatGPT Dot的伴侣，通过蓝牙低能耗连接手机，实现语音输入和文本输出，语音交互体验流畅，但需注意电池续航问题。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Hellridergo/meu-dot",
+     "stars": 2,
+     "created": "2026-11-06"
+    }
+   ]
   }
  ],
  "legacy": [
